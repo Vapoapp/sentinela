@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-29T21:10:21.915Z",
+  "updatedAt": "2026-11-29T21:11:17.814Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 40
+      "count": 42
     },
     "niteroi": {
       "ok": true,
@@ -102,8 +102,8 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "29/11/2026 05:00",
-      "imo": "9598256",
-      "navio": "EAGLE PARAIBA",
+      "imo": "9492050",
+      "navio": "MADRE DE DEUS",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "TPP1 - PETROBRAS PP1",
@@ -112,8 +112,8 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "29/11/2026 05:00",
-      "imo": "9492050",
-      "navio": "MADRE DE DEUS",
+      "imo": "9598256",
+      "navio": "EAGLE PARAIBA",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "TPP1 - PETROBRAS PP1",
@@ -222,22 +222,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "29/11/2026 12:00",
-      "imo": "9442055",
-      "navio": "TALHA-MAR",
-      "tipo": "SAÍDA",
-      "de": "NIT - ATRACADO NITERÓI",
-      "para": "-",
-      "agente": "TIDEWATER DO BRASIL S.A."
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "29/11/2026 12:00",
       "imo": "9494618",
       "navio": "A.H. VALLETTA (REB)",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO",
       "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "29/11/2026 12:00",
+      "imo": "9442055",
+      "navio": "TALHA-MAR",
+      "tipo": "SAÍDA",
+      "de": "NIT - ATRACADO NITERÓI",
+      "para": "-",
+      "agente": "TIDEWATER DO BRASIL S.A."
     },
     {
       "porto": "Rio de Janeiro",
@@ -302,16 +302,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "29/11/2026 16:00",
-      "imo": "9720201",
-      "navio": "MSC DOMITILLE",
-      "tipo": "SAÍDA",
-      "de": "2C21 - TECON 3 - MRIO",
-      "para": "-",
-      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "29/11/2026 16:00",
       "imo": "9419565",
       "navio": "RIO SPIRIT",
       "tipo": "ENTRADA",
@@ -321,13 +311,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "29/11/2026 17:00",
-      "imo": "9324837",
-      "navio": "NAVIOS VERMILION",
+      "inicio": "29/11/2026 16:00",
+      "imo": "9720201",
+      "navio": "MSC DOMITILLE",
       "tipo": "SAÍDA",
-      "de": "2C11 - TECON - ICTSI 1",
+      "de": "2C21 - TECON 3 - MRIO",
       "para": "-",
-      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -338,6 +328,16 @@
       "de": "2TS1 - Terminal Siderúrgico parte 1",
       "para": "-",
       "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "29/11/2026 17:00",
+      "imo": "9324837",
+      "navio": "NAVIOS VERMILION",
+      "tipo": "SAÍDA",
+      "de": "2C11 - TECON - ICTSI 1",
+      "para": "-",
+      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -391,6 +391,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "29/11/2026 18:00",
+      "imo": "9806495",
+      "navio": "STARNAV CIRCINUS",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "29/11/2026 19:00",
       "imo": "9448528",
       "navio": "CBO SUPPORTER (REB)",
@@ -398,6 +408,16 @@
       "de": "Fundeio - 2F6A - LARGO",
       "para": "TPBR - BRASCO",
       "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "29/11/2026 22:00",
+      "imo": "9519119",
+      "navio": "BRASILIA HIGHWAY",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2R11 - Terminal - MCAR - TECON 5 - MULTI-RIO OPERAÇÕES PORTUÁRIAS S.A.",
+      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -411,13 +431,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "29/11/2026 22:00",
-      "imo": "9519119",
-      "navio": "BRASILIA HIGHWAY",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2R11 - Terminal - MCAR - TECON 5 - MULTI-RIO OPERAÇÕES PORTUÁRIAS S.A.",
-      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+      "inicio": "29/11/2026 23:00",
+      "imo": "9946312",
+      "navio": "NS EXPLORER",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F01N - Visita Norte",
+      "para": "-",
+      "agente": "ISS MARINE SERVICES LTDA"
     },
     {
       "porto": "Niterói",
