@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30T16:36:18.864Z",
+  "updatedAt": "2026-11-30T16:37:19.879Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 40
+      "count": 41
     },
     "niteroi": {
       "ok": true,
@@ -112,22 +112,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "30/11/2026 09:00",
-      "imo": "9656187",
-      "navio": "SAPURA DIAMANTE (BAND. GREYLIST PARIS MOU)",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "LOTUS AGENCIA MARITIMA E OPERADORA PORTUARIA LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "30/11/2026 09:00",
-      "imo": "9668752",
-      "navio": "STARNAV REGULUS",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+      "imo": "9768320",
+      "navio": "CMM PURITY",
+      "tipo": "SAÍDA",
+      "de": "ESCA - ESTALEIRO CASSINU",
+      "para": "-",
+      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -142,12 +132,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "30/11/2026 09:00",
-      "imo": "9768320",
-      "navio": "CMM PURITY",
-      "tipo": "SAÍDA",
-      "de": "ESCA - ESTALEIRO CASSINU",
-      "para": "-",
-      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
+      "imo": "9668752",
+      "navio": "STARNAV REGULUS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "30/11/2026 09:00",
+      "imo": "9656187",
+      "navio": "SAPURA DIAMANTE (BAND. GREYLIST PARIS MOU)",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "LOTUS AGENCIA MARITIMA E OPERADORA PORTUARIA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -202,6 +202,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "30/11/2026 11:30",
+      "imo": "9448528",
+      "navio": "CBO SUPPORTER (REB)",
+      "tipo": "MUDANÇA",
+      "de": "2P19 - Terminal Petrobrás SC",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "30/11/2026 11:30",
       "imo": "9642588",
       "navio": "LARUS",
       "tipo": "SAÍDA",
@@ -221,13 +231,23 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "30/11/2026 11:30",
-      "imo": "9448528",
-      "navio": "CBO SUPPORTER (REB)",
+      "inicio": "30/11/2026 12:00",
+      "imo": "9767833",
+      "navio": "CBO PARINTINS",
       "tipo": "MUDANÇA",
-      "de": "2P19 - Terminal Petrobrás SC",
-      "para": "Fundeio - 2F6A - LARGO",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "ESPR - MacLaren Ilha da Conceição",
       "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "30/11/2026 12:00",
+      "imo": "9649835",
+      "navio": "CMA CGM SANTOS (REB)",
+      "tipo": "SAÍDA",
+      "de": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
+      "para": "-",
+      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -248,16 +268,6 @@
       "de": "TPP1 - PETROBRAS PP1",
       "para": "TPP2 - PETROBRAS PP2",
       "agente": "GAC DO BRASIL LTDA."
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "30/11/2026 12:00",
-      "imo": "9649835",
-      "navio": "CMA CGM SANTOS (REB)",
-      "tipo": "SAÍDA",
-      "de": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
-      "para": "-",
-      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
