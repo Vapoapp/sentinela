@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30T11:17:15.296Z",
+  "updatedAt": "2026-11-30T11:18:18.721Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "niteroi": {
       "ok": true,
@@ -257,6 +257,16 @@
       "tipo": "ENTRADA",
       "de": "-",
       "para": "2R11 - Terminal - MCAR - TECON 5 - MULTI-RIO OPERAÇÕES PORTUÁRIAS S.A.",
+      "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/12/2026 11:30",
+      "imo": "9441520",
+      "navio": "HORIZON RAY",
+      "tipo": "SAÍDA",
+      "de": "2R11 - Terminal - MCAR - TECON 5 - MULTI-RIO OPERAÇÕES PORTUÁRIAS S.A.",
+      "para": "-",
       "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
     },
     {
