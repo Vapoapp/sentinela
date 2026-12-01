@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T12:46:18.739Z",
+  "updatedAt": "2026-12-01T12:47:24.844Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 46
+      "count": 48
     },
     "niteroi": {
       "ok": true,
@@ -222,16 +222,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "01/12/2026 07:30",
-      "imo": "9768320",
-      "navio": "CMM PURITY",
-      "tipo": "SAÍDA",
-      "de": "ESCA - ESTALEIRO CASSINU",
-      "para": "-",
-      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "01/12/2026 07:30",
       "imo": "9551868",
       "navio": "BLUEFIN",
       "tipo": "ENTRADA",
@@ -241,13 +231,23 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "01/12/2026 07:30",
+      "imo": "9768320",
+      "navio": "CMM PURITY",
+      "tipo": "SAÍDA",
+      "de": "ESCA - ESTALEIRO CASSINU",
+      "para": "-",
+      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "01/12/2026 08:00",
-      "imo": "1066166",
-      "navio": "WILLOW PG",
+      "imo": "9806495",
+      "navio": "STARNAV CIRCINUS",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "TPEX - EXXON SOLUTEC",
-      "agente": "LBH BRASIL AGENCIAMENTO MARITIMO LTDA"
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -258,6 +258,16 @@
       "de": "-",
       "para": "Fundeio - WPT 65 - 2F6A",
       "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/12/2026 08:00",
+      "imo": "1066166",
+      "navio": "WILLOW PG",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPEX - EXXON SOLUTEC",
+      "agente": "LBH BRASIL AGENCIAMENTO MARITIMO LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -332,22 +342,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "01/12/2026 13:00",
-      "imo": "9799082",
-      "navio": "STARNAV HYDRA",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "01/12/2026 13:00",
       "imo": "9618769",
       "navio": "MAR LIMPO III",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F06 - LARGO OESTE",
       "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/12/2026 13:00",
+      "imo": "9799082",
+      "navio": "STARNAV HYDRA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -478,6 +488,16 @@
       "de": "2TS2 - Terminal Siderúrgico parte 2 a 6",
       "para": "-",
       "agente": "SMART OFFSHORE AGÊNCIA MARÍTIMA DO BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "02/12/2026 21:30",
+      "imo": "9968449",
+      "navio": "ITHACA",
+      "tipo": "SAÍDA",
+      "de": "2C21 - TECON 3 - MRIO",
+      "para": "-",
+      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
     },
     {
       "porto": "Niterói",
