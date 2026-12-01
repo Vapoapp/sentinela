@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T23:20:24.132Z",
+  "updatedAt": "2026-12-01T23:21:16.235Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 76
+      "count": 77
     },
     "niteroi": {
       "ok": true,
@@ -231,6 +231,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "01/12/2026 07:30",
+      "imo": "9768320",
+      "navio": "CMM PURITY",
+      "tipo": "MUDANÇA",
+      "de": "ESCA - ESTALEIRO CASSINU",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "01/12/2026 08:00",
       "imo": "9806495",
       "navio": "STARNAV CIRCINUS",
@@ -242,22 +252,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "01/12/2026 08:00",
-      "imo": "1066166",
-      "navio": "WILLOW PG",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "TPEX - EXXON SOLUTEC",
-      "agente": "LBH BRASIL AGENCIAMENTO MARITIMO LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "01/12/2026 08:00",
       "imo": "9382229",
       "navio": "NORTH OCEAN 102",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - WPT 65 - 2F6A",
       "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/12/2026 08:00",
+      "imo": "1066166",
+      "navio": "WILLOW PG",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPEX - EXXON SOLUTEC",
+      "agente": "LBH BRASIL AGENCIAMENTO MARITIMO LTDA"
     },
     {
       "porto": "Rio de Janeiro",
