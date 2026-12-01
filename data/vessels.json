@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T00:48:15.931Z",
+  "updatedAt": "2026-12-01T00:49:14.912Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 56
+      "count": 57
     },
     "niteroi": {
       "ok": true,
@@ -578,6 +578,16 @@
       "de": "2N04 - Armazém 4 e 5",
       "para": "-",
       "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/12/2026 20:00",
+      "imo": "9372456",
+      "navio": "CELEBRITY EQUINOX",
+      "tipo": "SAÍDA",
+      "de": "2N02 - TERMINAL DE PASSAGEIROS 1",
+      "para": "-",
+      "agente": "ISS MARINE SERVICES LTDA"
     },
     {
       "porto": "Niterói",
