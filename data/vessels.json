@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:11:20.947Z",
+  "updatedAt": "2026-12-01T05:12:16.886Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -19,16 +19,6 @@
     }
   },
   "vessels": [
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "01/12/2026 01:00",
-      "imo": "9324837",
-      "navio": "NAVIOS VERMILION",
-      "tipo": "SAÍDA",
-      "de": "2C11 - TECON - ICTSI 1",
-      "para": "-",
-      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
-    },
     {
       "porto": "Rio de Janeiro",
       "inicio": "01/12/2026 01:00",
@@ -142,6 +132,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "01/12/2026 07:00",
+      "imo": "9829409",
+      "navio": "ARCTOS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPS1 - PETROBRAS PS1",
+      "agente": "GAC DO BRASIL LTDA."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/12/2026 07:00",
       "imo": "9463035",
       "navio": "MSC NATASHA XIII",
       "tipo": "ENTRADA",
@@ -158,16 +158,6 @@
       "de": "-",
       "para": "2TS1 - Terminal Siderúrgico parte 1",
       "agente": "HMS BRASIL AGENCIAMENTOS MARITIMOS LTDA ME"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "01/12/2026 07:00",
-      "imo": "9829409",
-      "navio": "ARCTOS",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "TPS1 - PETROBRAS PS1",
-      "agente": "GAC DO BRASIL LTDA."
     },
     {
       "porto": "Rio de Janeiro",
@@ -188,6 +178,16 @@
       "de": "-",
       "para": "2N02 - TERMINAL DE PASSAGEIROS 1",
       "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/12/2026 09:30",
+      "imo": "9324837",
+      "navio": "NAVIOS VERMILION",
+      "tipo": "SAÍDA",
+      "de": "2C11 - TECON - ICTSI 1",
+      "para": "-",
+      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
