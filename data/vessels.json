@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02T10:37:21.655Z",
+  "updatedAt": "2026-12-02T10:38:20.110Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 37
+      "count": 40
     },
     "niteroi": {
       "ok": true,
@@ -68,6 +68,16 @@
       "de": "TPBR - BRASCO",
       "para": "Fundeio - 2F6A - LARGO",
       "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "02/12/2026 03:00",
+      "imo": "9659634",
+      "navio": "BARU TESORO",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "2TS1 - Terminal Siderúrgico parte 1",
+      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
     },
     {
       "porto": "Rio de Janeiro",
@@ -291,6 +301,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "02/12/2026 10:00",
+      "imo": "9551868",
+      "navio": "BLUEFIN",
+      "tipo": "SAÍDA",
+      "de": "TPEX - EXXON SOLUTEC",
+      "para": "-",
+      "agente": "SHIPLOG SERVIÇOS DE AGENCIAMENTO MARÍTIMO E LOGÍSTICA LTDA."
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "02/12/2026 11:30",
       "imo": "9649835",
       "navio": "CMA CGM SANTOS (REB)",
@@ -298,6 +318,16 @@
       "de": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
       "para": "-",
       "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "02/12/2026 12:00",
+      "imo": "1066166",
+      "navio": "WILLOW PG",
+      "tipo": "MUDANÇA",
+      "de": "TPEX - EXXON SOLUTEC",
+      "para": "2NTO - Terminal de Óleo",
+      "agente": "LBH BRASIL AGENCIAMENTO MARITIMO LTDA"
     },
     {
       "porto": "Rio de Janeiro",
