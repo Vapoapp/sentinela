@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02T11:54:17.366Z",
+  "updatedAt": "2026-12-02T11:55:18.408Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 46
+      "count": 47
     },
     "niteroi": {
       "ok": true,
@@ -422,6 +422,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "02/12/2026 18:00",
+      "imo": "9577886",
+      "navio": "DISCOVERER",
+      "tipo": "SAÍDA",
+      "de": "2N10 - Terminal de Trigo",
+      "para": "-",
+      "agente": "SEASHORE SOLUTIONS COMÉRCIO E SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "02/12/2026 18:00",
       "imo": "9614141",
       "navio": "MAJESTIC PRINCESS",
       "tipo": "SAÍDA",
@@ -501,7 +511,7 @@
     },
     {
       "porto": "Niterói",
-      "inicio": "02/12/2026 10:00",
+      "inicio": "02/12/2026 12:00",
       "imo": "9423437",
       "navio": "AKOFS SANTOS (REB)",
       "tipo": "SAÍDA",
