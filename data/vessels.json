@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T23:01:22.426Z",
+  "updatedAt": "2026-12-03T23:02:17.778Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 70
+      "count": 71
     },
     "niteroi": {
       "ok": true,
@@ -442,16 +442,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 15:30",
-      "imo": "9944417",
-      "navio": "BRAM SPIRIT",
-      "tipo": "MUDANÇA",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "03/12/2026 15:30",
       "imo": "9715751",
       "navio": "STARNAV PHOENIX",
       "tipo": "ENTRADA",
@@ -461,12 +451,12 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "03/12/2026 16:00",
-      "imo": "9476915",
-      "navio": "BUSHBUCK (REB)",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "TPBR - BRASCO",
+      "inicio": "03/12/2026 15:30",
+      "imo": "9944417",
+      "navio": "BRAM SPIRIT",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "Fundeio - 2F6A - LARGO",
       "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
     },
     {
@@ -478,6 +468,16 @@
       "de": "-",
       "para": "Fundeio - 2F03 - Feiticeira",
       "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 16:00",
+      "imo": "9476915",
+      "navio": "BUSHBUCK (REB)",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPBR - BRASCO",
+      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -532,6 +532,26 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 20:00",
+      "imo": "9762003",
+      "navio": "C SEPETIBA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "ESCM - ESTALEIRO CAMORIM",
+      "agente": "SAM OFFSHORE ACU SERVIÇOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 20:00",
+      "imo": "9690432",
+      "navio": "BRAM BUCCANEER",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 20:00",
       "imo": "9476886",
       "navio": "REEDBUCK (REB)",
       "tipo": "MUDANÇA",
@@ -551,26 +571,6 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "03/12/2026 20:00",
-      "imo": "9690432",
-      "navio": "BRAM BUCCANEER",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "03/12/2026 20:00",
-      "imo": "9762003",
-      "navio": "C SEPETIBA",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "ESCM - ESTALEIRO CAMORIM",
-      "agente": "SAM OFFSHORE ACU SERVIÇOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 21:30",
       "imo": "9766621",
       "navio": "CBO ALIANÇA",
@@ -582,12 +582,32 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 22:00",
+      "imo": "9565651",
+      "navio": "CBO ALESSANDRA",
+      "tipo": "SAÍDA",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-",
+      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 22:00",
       "imo": "9806495",
       "navio": "STARNAV CIRCINUS",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO",
       "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 23:00",
+      "imo": "1111973",
+      "navio": "SATURN 5701",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F05 - SW DA ILHA DAS ENXADAS",
+      "para": "2N11 - Armazém 13",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -608,16 +628,6 @@
       "de": "2C22 - TECON 2 - MRIO",
       "para": "-",
       "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "03/12/2026 23:00",
-      "imo": "1111973",
-      "navio": "SATURN 5701",
-      "tipo": "MUDANÇA",
-      "de": "Fundeio - 2F05 - SW DA ILHA DAS ENXADAS",
-      "para": "2N11 - Armazém 13",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
