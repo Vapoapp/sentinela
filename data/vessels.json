@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T10:39:20.716Z",
+  "updatedAt": "2026-12-03T10:40:24.688Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 29
+      "count": 30
     },
     "niteroi": {
       "ok": true,
@@ -52,6 +52,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 03:00",
+      "imo": "3810521744",
+      "navio": "C NIQUEL",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPCM - Estaleiro Camorim",
+      "agente": "CAMORIM SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 03:00",
       "imo": "9357169",
       "navio": "ASSO VENTISETTE",
       "tipo": "MUDANÇA",
@@ -82,12 +92,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 05:00",
-      "imo": "9249489",
-      "navio": "NORMAND FLOWER (REB)",
+      "imo": "9598256",
+      "navio": "EAGLE PARAIBA",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "ESPR - MacLaren Ilha da Conceição",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+      "para": "TPP1 - PETROBRAS PP1",
+      "agente": "GAC DO BRASIL LTDA."
     },
     {
       "porto": "Rio de Janeiro",
@@ -102,12 +112,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 05:00",
-      "imo": "9598256",
-      "navio": "EAGLE PARAIBA",
+      "imo": "9249489",
+      "navio": "NORMAND FLOWER (REB)",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "TPP1 - PETROBRAS PP1",
-      "agente": "GAC DO BRASIL LTDA."
+      "para": "ESPR - MacLaren Ilha da Conceição",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
