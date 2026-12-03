@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T00:40:24.460Z",
+  "updatedAt": "2026-12-03T00:41:14.182Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 74
+      "count": 75
     },
     "niteroi": {
       "ok": true,
@@ -652,22 +652,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "02/12/2026 20:00",
-      "imo": "9578892",
-      "navio": "CBO COPACABANA",
-      "tipo": "MUDANÇA",
-      "de": "NIT - ATRACADO NITERÓI",
-      "para": "NIT - ATRACADO NITERÓI",
-      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "02/12/2026 20:00",
       "imo": "9787429",
       "navio": "OSTREIRO (REB)",
       "tipo": "SAÍDA",
       "de": "TPBR - BRASCO",
       "para": "-",
       "agente": "TIDEWATER DO BRASIL S.A."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "02/12/2026 20:00",
+      "imo": "9578892",
+      "navio": "CBO COPACABANA",
+      "tipo": "MUDANÇA",
+      "de": "NIT - ATRACADO NITERÓI",
+      "para": "NIT - ATRACADO NITERÓI",
+      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -758,6 +758,16 @@
       "de": "-",
       "para": "ESCM - ESTALEIRO CAMORIM",
       "agente": "SAM OFFSHORE ACU SERVIÇOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 23:00",
+      "imo": "1111973",
+      "navio": "SATURN 5701",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F05 - SW DA ILHA DAS ENXADAS",
+      "para": "2N11 - Armazém 13",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Niterói",
