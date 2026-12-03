@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:32:17.084Z",
+  "updatedAt": "2026-12-03T12:33:27.471Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -92,16 +92,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 05:00",
-      "imo": "9578892",
-      "navio": "CBO COPACABANA",
-      "tipo": "MUDANÇA",
-      "de": "NIT - ATRACADO NITERÓI",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "03/12/2026 05:00",
       "imo": "9598256",
       "navio": "EAGLE PARAIBA",
       "tipo": "ENTRADA",
@@ -112,22 +102,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 05:00",
+      "imo": "9578892",
+      "navio": "CBO COPACABANA",
+      "tipo": "MUDANÇA",
+      "de": "NIT - ATRACADO NITERÓI",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 05:00",
       "imo": "9249489",
       "navio": "NORMAND FLOWER (REB)",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "ESPR - MacLaren Ilha da Conceição",
       "agente": "SOLANA AGENCIA MARITIMA LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "03/12/2026 05:30",
-      "imo": "9424936",
-      "navio": "ONE MAXIM",
-      "tipo": "SAÍDA",
-      "de": "2C22 - TECON 2 - MRIO",
-      "para": "-",
-      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -172,16 +162,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 07:00",
-      "imo": "9767807",
-      "navio": "CBO IGUAÇU",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "03/12/2026 07:00",
       "imo": "9385271",
       "navio": "HOS TAURUS (REB)",
       "tipo": "ENTRADA",
@@ -198,6 +178,16 @@
       "de": "-",
       "para": "2TS2 - Terminal Siderúrgico parte 2 a 6",
       "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 07:00",
+      "imo": "9767807",
+      "navio": "CBO IGUAÇU",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
     },
     {
       "porto": "Rio de Janeiro",
@@ -368,6 +358,16 @@
       "de": "Fundeio - 2F05 - SW DA ILHA DAS ENXADAS",
       "para": "2N11 - Armazém 13",
       "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 23:00",
+      "imo": "9424936",
+      "navio": "ONE MAXIM",
+      "tipo": "SAÍDA",
+      "de": "2C22 - TECON 2 - MRIO",
+      "para": "-",
+      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
