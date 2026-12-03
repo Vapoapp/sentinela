@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T19:41:15.643Z",
+  "updatedAt": "2026-12-03T19:42:21.078Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 53
+      "count": 54
     },
     "niteroi": {
       "ok": true,
@@ -371,6 +371,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 13:00",
+      "imo": "9968865",
+      "navio": "KOTA EMBUN",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
+      "agente": "PACIFIC INTERNATIONAL LINES AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 13:30",
       "imo": "9256482",
       "navio": "GSL NINGBO",
@@ -402,22 +412,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 15:00",
-      "imo": "9702883",
-      "navio": "CBO WISER (REB)",
-      "tipo": "SAÍDA",
-      "de": "Fundeio - 2F06 - LARGO OESTE",
-      "para": "-",
-      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "03/12/2026 15:00",
       "imo": "9729099",
       "navio": "CMA CGM LISA MARIE",
       "tipo": "SAÍDA",
       "de": "2C11 - TECON - ICTSI 1",
       "para": "-",
       "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 15:00",
+      "imo": "9702883",
+      "navio": "CBO WISER (REB)",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "-",
+      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
     },
     {
       "porto": "Rio de Janeiro",
