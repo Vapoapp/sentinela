@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T05:11:17.523Z",
+  "updatedAt": "2026-12-03T05:12:15.356Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 16
+      "count": 17
     },
     "niteroi": {
       "ok": true,
@@ -19,6 +19,16 @@
     }
   },
   "vessels": [
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 01:30",
+      "imo": "9659567",
+      "navio": "BARU ÁTRIA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F06 - LARGO OESTE",
+      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
+    },
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 05:00",
