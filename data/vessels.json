@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:12:18.025Z",
+  "updatedAt": "2026-12-03T10:13:18.758Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "angra": {
       "ok": true,
@@ -327,6 +327,16 @@
       "tipo": "ENTRADA",
       "de": "-",
       "para": "303 - TECON - SEPETIBA TECON S.A.",
+      "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "03/12/2026 18:00",
+      "imo": "9976458",
+      "navio": "GREEN RIO DE JANEIRO",
+      "tipo": "SAÍDA",
+      "de": "302 - TECON - SEPETIBA TECON S.A.",
+      "para": "-",
       "agente": "ISS MARINE SERVICES LTDA"
     },
     {
