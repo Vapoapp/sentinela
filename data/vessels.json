@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T00:50:24.039Z",
+  "updatedAt": "2026-12-03T00:51:16.089Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 84
+      "count": 85
     },
     "niteroi": {
       "ok": true,
@@ -767,6 +767,16 @@
       "tipo": "MUDANÇA",
       "de": "2N11 - Armazém 13",
       "para": "Fundeio - 2F05 - SW DA ILHA DAS ENXADAS",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 05:00",
+      "imo": "9249489",
+      "navio": "NORMAND FLOWER (REB)",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "ESPR - MacLaren Ilha da Conceição",
       "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
