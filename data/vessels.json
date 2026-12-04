@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T06:58:17.222Z",
+  "updatedAt": "2026-12-04T06:59:16.028Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 18
+      "count": 20
     },
     "niteroi": {
       "ok": true,
@@ -51,6 +51,26 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "04/12/2026 04:50",
+      "imo": "9659634",
+      "navio": "BARU TESORO",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "2TS1 - Terminal Siderúrgico parte 1",
+      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "04/12/2026 05:00",
+      "imo": "9787405",
+      "navio": "PARDELA (REB)",
+      "tipo": "SAÍDA",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-",
+      "agente": "ROCHAMAR AGÊNCIA MARÍTIMA S.A."
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "04/12/2026 05:00",
       "imo": "9799070",
       "navio": "STARNAV SCORPIUS",
@@ -58,26 +78,6 @@
       "de": "2PAL - Terminal Petrobras AL",
       "para": "2P19 - Terminal Petrobrás SC",
       "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "04/12/2026 06:00",
-      "imo": "9382229",
-      "navio": "NORTH OCEAN 102",
-      "tipo": "MUDANÇA",
-      "de": "2N09 - Armazém 10",
-      "para": "Fundeio - WPT 65 - 2F6A",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "04/12/2026 06:00",
-      "imo": "9389576",
-      "navio": "SKANDI SALVADOR",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2TS2 - Terminal Siderúrgico parte 2 a 6",
-      "agente": "SMART OFFSHORE AGÊNCIA MARÍTIMA DO BRASIL LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -101,13 +101,23 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "04/12/2026 07:00",
-      "imo": "9759496",
-      "navio": "STARNAV VOLANS",
+      "inicio": "04/12/2026 06:00",
+      "imo": "9382229",
+      "navio": "NORTH OCEAN 102",
       "tipo": "MUDANÇA",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "TPBR - BRASCO",
-      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+      "de": "2N09 - Armazém 10",
+      "para": "Fundeio - WPT 65 - 2F6A",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "04/12/2026 06:00",
+      "imo": "9389576",
+      "navio": "SKANDI SALVADOR",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2TS2 - Terminal Siderúrgico parte 2 a 6",
+      "agente": "SMART OFFSHORE AGÊNCIA MARÍTIMA DO BRASIL LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -118,6 +128,16 @@
       "de": "-",
       "para": "2N10 - Terminal de Trigo",
       "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "04/12/2026 07:00",
+      "imo": "9759496",
+      "navio": "STARNAV VOLANS",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "TPBR - BRASCO",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
