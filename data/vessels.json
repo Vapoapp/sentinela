@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:04:17.557Z",
+  "updatedAt": "2026-12-04T18:05:19.877Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 5
+      "count": 10
     },
     "angra": {
       "ok": true,
@@ -578,6 +578,56 @@
       "de": "303 - TECON - SEPETIBA TECON S.A.",
       "para": "-",
       "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "05/12/2026 03:00",
+      "imo": "9872169",
+      "navio": "COSCO SHIPPING JIN XIU",
+      "tipo": "SAÍDA",
+      "de": "302 - TECON - SEPETIBA TECON S.A.",
+      "para": "-",
+      "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "05/12/2026 04:00",
+      "imo": "9911733",
+      "navio": "NEW WAVELET",
+      "tipo": "MUDANÇA",
+      "de": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
+      "para": "Fundeio - 5FA1 - Área de Fundeio A1",
+      "agente": "GEM SHIPPING LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "05/12/2026 05:30",
+      "imo": "9976422",
+      "navio": "GREEN RIO GRANDE",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "302 - TECON - SEPETIBA TECON S.A.",
+      "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "05/12/2026 06:30",
+      "imo": "9508304",
+      "navio": "BBC GANGES",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "303 - TECON - SEPETIBA TECON S.A.",
+      "agente": "BRAZILIAN PORT AGENTS"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "05/12/2026 07:30",
+      "imo": "9980423",
+      "navio": "AIN AL SAROOJ",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
+      "agente": "THP SHIPPING AND LOGISTICS LTDA"
     }
   ]
 }
