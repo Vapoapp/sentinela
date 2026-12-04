@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T01:42:16.039Z",
+  "updatedAt": "2026-12-04T01:43:16.294Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 80
+      "count": 81
     },
     "niteroi": {
       "ok": true,
@@ -611,6 +611,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 22:30",
+      "imo": "9702883",
+      "navio": "CBO WISER (REB)",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 23:00",
       "imo": "1111973",
       "navio": "SATURN 5701",
@@ -702,22 +712,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "04/12/2026 06:00",
-      "imo": "9453896",
-      "navio": "ABDIAS NASCIMENTO",
-      "tipo": "SAÍDA",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-",
-      "agente": "GAC DO BRASIL LTDA."
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "04/12/2026 06:00",
       "imo": "9389576",
       "navio": "SKANDI SALVADOR",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "2TS2 - Terminal Siderúrgico parte 2 a 6",
       "agente": "SMART OFFSHORE AGÊNCIA MARÍTIMA DO BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "04/12/2026 06:00",
+      "imo": "9453896",
+      "navio": "ABDIAS NASCIMENTO",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-",
+      "agente": "GAC DO BRASIL LTDA."
     },
     {
       "porto": "Rio de Janeiro",
