@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-04T00:08:18.837Z",
+  "updatedAt": "2026-12-04T00:09:24.858Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 71
+      "count": 72
     },
     "niteroi": {
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "itaguai": {
       "ok": true,
@@ -372,22 +372,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 13:00",
-      "imo": "9358826",
-      "navio": "SEVEN OCEANS",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - WPT 65 - 2F6A",
-      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "03/12/2026 13:00",
       "imo": "9715737",
       "navio": "STARNAV ANDROMEDA",
       "tipo": "MUDANÇA",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "2TS1 - Terminal Siderúrgico parte 1",
       "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 13:00",
+      "imo": "9358826",
+      "navio": "SEVEN OCEANS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - WPT 65 - 2F6A",
+      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -571,6 +571,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "03/12/2026 20:30",
+      "imo": "9573440",
+      "navio": "NORMAND CARIOCA",
+      "tipo": "SAÍDA",
+      "de": "TPBR - BRASCO",
+      "para": "-",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "03/12/2026 21:30",
       "imo": "9766621",
       "navio": "CBO ALIANÇA",
@@ -748,6 +758,16 @@
       "de": "4103 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
       "para": "-",
       "agente": "BRAM OFFSHORE"
+    },
+    {
+      "porto": "Niterói",
+      "inicio": "04/12/2026 06:00",
+      "imo": "9538086",
+      "navio": "OCEANICASUB XIX",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
+      "agente": "OCEANICA ENGENHARIA E CONSULTORIA S.A."
     },
     {
       "porto": "Niterói",
