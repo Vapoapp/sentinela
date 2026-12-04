@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T16:42:23.462Z",
+  "updatedAt": "2026-12-04T16:43:14.289Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 44
+      "count": 45
     },
     "niteroi": {
       "ok": true,
@@ -448,6 +448,16 @@
       "de": "2C11 - TECON - ICTSI 1",
       "para": "-",
       "agente": "MSC MEDITERRANEAN"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "05/12/2026 13:30",
+      "imo": "9720471",
+      "navio": "MSC JEONGMIN",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C21 - TECON 3 - MRIO",
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
     },
     {
       "porto": "Rio de Janeiro",
