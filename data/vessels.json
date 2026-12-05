@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-05T01:24:15.222Z",
+  "updatedAt": "2026-12-05T01:25:15.939Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 73
+      "count": 74
     },
     "niteroi": {
       "ok": true,
@@ -462,12 +462,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "04/12/2026 19:00",
-      "imo": "9678147",
-      "navio": "BRAVANTE II",
+      "imo": "9659579",
+      "navio": "BARU MUCURA",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F06 - LARGO OESTE",
-      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
     },
     {
       "porto": "Rio de Janeiro",
@@ -482,12 +482,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "04/12/2026 19:00",
-      "imo": "9659579",
-      "navio": "BARU MUCURA",
+      "imo": "9678147",
+      "navio": "BRAVANTE II",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F06 - LARGO OESTE",
-      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
+      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -528,6 +528,16 @@
       "de": "2P19 - Terminal Petrobrás SC",
       "para": "Fundeio - 2F06 - LARGO OESTE",
       "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "04/12/2026 22:50",
+      "imo": "3813883612",
+      "navio": "C MACAÉ",
+      "tipo": "SAÍDA",
+      "de": "TPCM - Estaleiro Camorim",
+      "para": "-",
+      "agente": "CAMORIM SERVIÇOS MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
