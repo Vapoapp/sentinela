@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-06T09:04:15.391Z",
+  "updatedAt": "2026-12-06T09:05:18.372Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 5
+      "count": 7
     },
     "niteroi": {
       "ok": true,
@@ -64,6 +64,26 @@
       "inicio": "06/12/2026 18:30",
       "imo": "9506394",
       "navio": "LOG-IN DISCOVERY (REB S/L)",
+      "tipo": "SAÍDA",
+      "de": "2C21 - TECON 3 - MRIO",
+      "para": "-",
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "06/12/2026 20:00",
+      "imo": "9359806",
+      "navio": "MSC SPLENDIDA",
+      "tipo": "SAÍDA",
+      "de": "2N04 - Armazém 4 e 5",
+      "para": "-",
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "06/12/2026 23:30",
+      "imo": "9619438",
+      "navio": "MSC ALBANY",
       "tipo": "SAÍDA",
       "de": "2C21 - TECON 3 - MRIO",
       "para": "-",
