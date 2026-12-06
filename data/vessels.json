@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-06T23:28:15.070Z",
+  "updatedAt": "2026-12-06T23:29:14.687Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 49
+      "count": 50
     },
     "niteroi": {
       "ok": true,
@@ -242,6 +242,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "06/12/2026 15:00",
+      "imo": "9442067",
+      "navio": "TORDA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "TIDEWATER NAVEGAÇÃO BRASILEIRA S.A"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "06/12/2026 15:00",
       "imo": "9656199",
       "navio": "SAPURA TOPAZIO",
       "tipo": "SAÍDA",
@@ -251,13 +261,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "06/12/2026 15:00",
-      "imo": "9442067",
-      "navio": "TORDA",
+      "inicio": "06/12/2026 17:00",
+      "imo": "9768320",
+      "navio": "CMM PURITY",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "TIDEWATER NAVEGAÇÃO BRASILEIRA S.A"
+      "para": "Fundeio - 2F06 - LARGO OESTE",
+      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
