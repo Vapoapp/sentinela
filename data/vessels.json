@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-06T09:07:15.331Z",
+  "updatedAt": "2026-12-06T09:08:16.951Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 15
+      "count": 16
     },
     "niteroi": {
       "ok": true,
@@ -157,6 +157,16 @@
       "tipo": "SAÍDA",
       "de": "2N04 - Armazém 4 e 5",
       "para": "-",
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "06/12/2026 23:30",
+      "imo": "9619438",
+      "navio": "MSC ALBANY",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C21 - TECON 3 - MRIO",
       "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
     },
     {
