@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-07T16:34:16.947Z",
+  "updatedAt": "2026-12-07T16:35:26.830Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 38
+      "count": 37
     },
     "niteroi": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 8
+      "count": 7
     },
     "angra": {
       "ok": true,
@@ -351,16 +351,6 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "08/12/2026 00:00",
-      "imo": "9585285",
-      "navio": "MSC DIVINA",
-      "tipo": "SAÍDA",
-      "de": "2N04 - Armazém 4 e 5",
-      "para": "-",
-      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
       "inicio": "08/12/2026 04:30",
       "imo": "9453638",
       "navio": "MARLIN",
@@ -508,16 +498,6 @@
       "de": "-",
       "para": "Fundeio - 5FB4 - Área de Fundeio B4",
       "agente": "L.M.A. SHIPPING  CONSULTING"
-    },
-    {
-      "porto": "Itaguaí",
-      "inicio": "07/12/2026 19:00",
-      "imo": "9508304",
-      "navio": "BBC GANGES",
-      "tipo": "SAÍDA",
-      "de": "303 - TECON - SEPETIBA TECON S.A.",
-      "para": "-",
-      "agente": "BRAZILIAN PORT AGENTS"
     }
   ]
 }
