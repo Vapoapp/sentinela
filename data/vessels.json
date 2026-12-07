@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:42:16.802Z",
+  "updatedAt": "2026-12-07T12:43:15.357Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 7
+      "count": 8
     },
     "angra": {
       "ok": true,
@@ -368,6 +368,16 @@
       "de": "Fundeio - 5FB1 - Área de Fundeio B1",
       "para": "102 - TECAR - CSN MINERAÇÃO S.A.",
       "agente": "THP SHIPPING AND LOGISTICS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "07/12/2026 13:00",
+      "imo": "9534432",
+      "navio": "INDUSTRIAL MOMENTUM",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "301 - TECON - SEPETIBA TECON S.A.",
+      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
     },
     {
       "porto": "Itaguaí",
