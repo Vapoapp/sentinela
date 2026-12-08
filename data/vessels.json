@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T01:48:19.590Z",
+  "updatedAt": "2026-12-08T01:49:15.987Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 60
+      "count": 61
     },
     "niteroi": {
       "ok": true,
@@ -502,6 +502,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "08/12/2026 07:00",
+      "imo": "9070565",
+      "navio": "MARCOS DIAS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "ESEN - ESTALEIRO ENAVE / RENAVE",
+      "agente": "HMS BRASIL AGENCIAMENTOS MARITIMOS LTDA ME"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 07:00",
       "imo": "9516222",
       "navio": "ARENDAL",
       "tipo": "ENTRADA",
@@ -521,13 +531,23 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "08/12/2026 07:00",
-      "imo": "9070565",
-      "navio": "MARCOS DIAS",
+      "inicio": "08/12/2026 08:00",
+      "imo": "9814973",
+      "navio": "SEALOADER 2",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "ESEN - ESTALEIRO ENAVE / RENAVE",
-      "agente": "HMS BRASIL AGENCIAMENTOS MARITIMOS LTDA ME"
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "GAC DO BRASIL LTDA."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 08:00",
+      "imo": "9734109",
+      "navio": "PHOENIX VANTAGE",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F01 - Visita",
+      "agente": "GAC DO BRASIL LTDA."
     },
     {
       "porto": "Rio de Janeiro",
@@ -548,16 +568,6 @@
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO",
       "agente": "GREAT OCEAN SERVIÇOS MARITIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "08/12/2026 08:00",
-      "imo": "9814973",
-      "navio": "SEALOADER 2",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "GAC DO BRASIL LTDA."
     },
     {
       "porto": "Rio de Janeiro",
