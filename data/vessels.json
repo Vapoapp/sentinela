@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T01:40:22.326Z",
+  "updatedAt": "2026-12-08T01:41:15.175Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 55
+      "count": 56
     },
     "niteroi": {
       "ok": true,
@@ -232,26 +232,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "07/12/2026 12:00",
-      "imo": "9686144",
-      "navio": "HOS REMINGTON",
-      "tipo": "SAÍDA",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-",
-      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "07/12/2026 12:00",
-      "imo": "9609794",
-      "navio": "POSH TEAL",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "ISS MARINE SERVICES LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "07/12/2026 12:00",
       "imo": "9440708",
       "navio": "FULMAR",
       "tipo": "MUDANÇA",
@@ -268,6 +248,26 @@
       "de": "-",
       "para": "2N04 - Armazém 4 e 5",
       "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "07/12/2026 12:00",
+      "imo": "9609794",
+      "navio": "POSH TEAL",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "07/12/2026 12:00",
+      "imo": "9686144",
+      "navio": "HOS REMINGTON",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-",
+      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -511,6 +511,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 07:00",
+      "imo": "9608910",
+      "navio": "ZI JING SONG",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F03 - Feiticeira",
+      "para": "-",
+      "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "08/12/2026 08:00",
       "imo": "1019931",
       "navio": "WINDCAT HAARLEM",
@@ -542,22 +552,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "08/12/2026 13:00",
-      "imo": "1100649",
-      "navio": "GARNET",
-      "tipo": "SAÍDA",
-      "de": "2C11 - TECON - ICTSI 1",
-      "para": "-",
-      "agente": "ZIM DO BRASIL LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "08/12/2026 13:00",
       "imo": "9836452",
       "navio": "CLYDE",
       "tipo": "MUDANÇA",
       "de": "TPS1 - PETROBRAS PS1",
       "para": "Fundeio - 2F10 - PREFERENCIAL GNL",
       "agente": "GAC DO BRASIL LTDA."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 13:00",
+      "imo": "1100649",
+      "navio": "GARNET",
+      "tipo": "SAÍDA",
+      "de": "2C11 - TECON - ICTSI 1",
+      "para": "-",
+      "agente": "ZIM DO BRASIL LTDA"
     },
     {
       "porto": "Rio de Janeiro",
