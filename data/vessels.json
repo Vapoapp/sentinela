@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T00:39:15.489Z",
+  "updatedAt": "2026-12-08T00:40:27.136Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 50
+      "count": 51
     },
     "niteroi": {
       "ok": true,
@@ -502,6 +502,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "08/12/2026 13:00",
+      "imo": "9836452",
+      "navio": "CLYDE",
+      "tipo": "MUDANÇA",
+      "de": "TPS1 - PETROBRAS PS1",
+      "para": "Fundeio - 2F10 - PREFERENCIAL GNL",
+      "agente": "GAC DO BRASIL LTDA."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 13:00",
       "imo": "1100649",
       "navio": "GARNET",
       "tipo": "SAÍDA",
@@ -511,13 +521,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "08/12/2026 13:00",
-      "imo": "9836452",
-      "navio": "CLYDE",
+      "inicio": "08/12/2026 14:30",
+      "imo": "9955428",
+      "navio": "Bochem Houston",
       "tipo": "MUDANÇA",
-      "de": "TPS1 - PETROBRAS PS1",
-      "para": "Fundeio - 2F10 - PREFERENCIAL GNL",
-      "agente": "GAC DO BRASIL LTDA."
+      "de": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
+      "para": "Fundeio - WPT 82 - 2F08",
+      "agente": "TRANSATLANTICA AGENCIAMENTO DE SERVICOS MARITIMOS"
     },
     {
       "porto": "Niterói",
