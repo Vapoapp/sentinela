@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T06:49:16.665Z",
+  "updatedAt": "2026-12-08T06:50:22.702Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "niteroi": {
       "ok": true,
@@ -112,6 +112,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "08/12/2026 06:00",
+      "imo": "1094979",
+      "navio": "STARNAV ELEKTRA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2TS1 - Terminal Siderúrgico parte 1",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 06:00",
       "imo": "9472684",
       "navio": "UNION LUCK",
       "tipo": "ENTRADA",
@@ -132,22 +142,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "08/12/2026 07:00",
-      "imo": "9516222",
-      "navio": "ARENDAL",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "TPP2 - PETROBRAS PP2",
-      "agente": "GAC DO BRASIL LTDA."
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "08/12/2026 07:00",
       "imo": "9070565",
       "navio": "MARCOS DIAS",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "ESEN - ESTALEIRO ENAVE / RENAVE",
       "agente": "HMS BRASIL AGENCIAMENTOS MARITIMOS LTDA ME"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 07:00",
+      "imo": "9516222",
+      "navio": "ARENDAL",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPP2 - PETROBRAS PP2",
+      "agente": "GAC DO BRASIL LTDA."
     },
     {
       "porto": "Rio de Janeiro",
