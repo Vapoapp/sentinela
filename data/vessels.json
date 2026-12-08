@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T11:09:16.712Z",
+  "updatedAt": "2026-12-08T11:10:25.855Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 30
+      "count": 31
     },
     "niteroi": {
       "ok": true,
@@ -131,13 +131,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "08/12/2026 07:00",
-      "imo": "9070565",
-      "navio": "MARCOS DIAS",
+      "inicio": "08/12/2026 06:00",
+      "imo": "9797371",
+      "navio": "SCENIC ECLIPSE",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "ESEN - ESTALEIRO ENAVE / RENAVE",
-      "agente": "HMS BRASIL AGENCIAMENTOS MARITIMOS LTDA ME"
+      "agente": "SHIPLOG SERVIÇOS DE AGENCIAMENTO MARÍTIMO E LOGÍSTICA LTDA."
     },
     {
       "porto": "Rio de Janeiro",
@@ -158,6 +158,16 @@
       "de": "Fundeio - 2F03 - Feiticeira",
       "para": "-",
       "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 07:00",
+      "imo": "9070565",
+      "navio": "MARCOS DIAS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "ESEN - ESTALEIRO ENAVE / RENAVE",
+      "agente": "HMS BRASIL AGENCIAMENTOS MARITIMOS LTDA ME"
     },
     {
       "porto": "Rio de Janeiro",
