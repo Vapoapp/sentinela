@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T01:45:21.536Z",
+  "updatedAt": "2026-12-08T01:46:16.670Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 57
+      "count": 58
     },
     "niteroi": {
       "ok": true,
@@ -181,6 +181,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "07/12/2026 09:00",
+      "imo": "9605279",
+      "navio": "MSC AMALFI",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C21 - TECON 3 - MRIO",
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "07/12/2026 10:00",
       "imo": "9630327",
       "navio": "POSIDONIA JAGUAR",
@@ -212,8 +222,8 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "07/12/2026 11:00",
-      "imo": "9624598",
-      "navio": "POSH HAWK",
+      "imo": "9658252",
+      "navio": "POSH EAGLE",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO",
@@ -222,8 +232,8 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "07/12/2026 11:00",
-      "imo": "9658252",
-      "navio": "POSH EAGLE",
+      "imo": "9624598",
+      "navio": "POSH HAWK",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO",
@@ -272,22 +282,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "07/12/2026 13:00",
-      "imo": "9687370",
-      "navio": "SW EMPRESS",
-      "tipo": "SAÍDA",
-      "de": "2N05 - Armazém 6",
-      "para": "-",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "07/12/2026 13:00",
       "imo": "9715751",
       "navio": "STARNAV PHOENIX",
       "tipo": "MUDANÇA",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "NIT - ATRACADO NITERÓI",
       "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "07/12/2026 13:00",
+      "imo": "9687370",
+      "navio": "SW EMPRESS",
+      "tipo": "SAÍDA",
+      "de": "2N05 - Armazém 6",
+      "para": "-",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
