@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T04:41:16.788Z",
+  "updatedAt": "2026-12-08T04:42:16.885Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "niteroi": {
       "ok": true,
@@ -228,6 +228,16 @@
       "de": "TPS1 - PETROBRAS PS1",
       "para": "Fundeio - 2F10 - PREFERENCIAL GNL",
       "agente": "GAC DO BRASIL LTDA."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 13:30",
+      "imo": "9439890",
+      "navio": "POSH COURAGE",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F06 - LARGO OESTE",
+      "agente": "ISS MARINE SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
