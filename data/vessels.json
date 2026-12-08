@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T04:42:16.885Z",
+  "updatedAt": "2026-12-08T04:43:15.258Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "niteroi": {
       "ok": true,
@@ -112,16 +112,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "08/12/2026 07:00",
-      "imo": "9608910",
-      "navio": "ZI JING SONG",
-      "tipo": "SAÍDA",
-      "de": "Fundeio - 2F03 - Feiticeira",
-      "para": "-",
-      "agente": "ISS MARINE SERVICES LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "08/12/2026 07:00",
       "imo": "9516222",
       "navio": "ARENDAL",
       "tipo": "ENTRADA",
@@ -132,12 +122,32 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "08/12/2026 07:00",
+      "imo": "9608910",
+      "navio": "ZI JING SONG",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F03 - Feiticeira",
+      "para": "-",
+      "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 07:00",
       "imo": "9070565",
       "navio": "MARCOS DIAS",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "ESEN - ESTALEIRO ENAVE / RENAVE",
       "agente": "HMS BRASIL AGENCIAMENTOS MARITIMOS LTDA ME"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 07:30",
+      "imo": "1094979",
+      "navio": "STARNAV ELEKTRA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
