@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T21:49:16.765Z",
+  "updatedAt": "2026-12-09T21:50:23.401Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 59
+      "count": 60
     },
     "niteroi": {
       "ok": true,
@@ -587,6 +587,16 @@
       "tipo": "SAÍDA",
       "de": "TPP2 - PETROBRAS PP2",
       "para": "-",
+      "agente": "GAC DO BRASIL LTDA."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "10/12/2026 15:00",
+      "imo": "9568184",
+      "navio": "JAG LEELA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPP2 - PETROBRAS PP2",
       "agente": "GAC DO BRASIL LTDA."
     },
     {
