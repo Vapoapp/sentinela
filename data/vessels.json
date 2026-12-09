@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T08:33:16.343Z",
+  "updatedAt": "2026-12-09T08:34:17.576Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "niteroi": {
       "ok": true,
@@ -121,6 +121,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "09/12/2026 05:35",
+      "imo": "9442067",
+      "navio": "TORDA",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "2PAL - Terminal Petrobras AL",
+      "agente": "TIDEWATER NAVEGAÇÃO BRASILEIRA S.A"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "09/12/2026 06:00",
       "imo": "9181467",
       "navio": "ARTEMIS ANGLER",
@@ -162,22 +172,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "09/12/2026 07:00",
-      "imo": "9509516",
-      "navio": "EFFY N",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2N07 - Pátio 8/9",
-      "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "09/12/2026 07:00",
       "imo": "9370070",
       "navio": "SIDDIS SAILOR (REB)",
       "tipo": "SAÍDA",
       "de": "2TS1 - Terminal Siderúrgico parte 1",
       "para": "-",
       "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "09/12/2026 07:00",
+      "imo": "9509516",
+      "navio": "EFFY N",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2N07 - Pátio 8/9",
+      "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
