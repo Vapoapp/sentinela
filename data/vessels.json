@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:25:18.367Z",
+  "updatedAt": "2026-12-09T18:26:17.455Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 7
+      "count": 17
     },
     "angra": {
       "ok": true,
@@ -628,6 +628,106 @@
       "de": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
       "para": "-",
       "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "09/12/2026 22:00",
+      "imo": "9843338",
+      "navio": "YUAN DONG HAI",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "agente": "TRIAINA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 06:00",
+      "imo": "9481295",
+      "navio": "NAVIOS LUZ",
+      "tipo": "SAÍDA",
+      "de": "102 - TECAR - CSN MINERAÇÃO S.A.",
+      "para": "-",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 07:00",
+      "imo": "9980423",
+      "navio": "AIN AL SAROOJ",
+      "tipo": "SAÍDA",
+      "de": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
+      "para": "-",
+      "agente": "THP SHIPPING AND LOGISTICS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 08:00",
+      "imo": "9852779",
+      "navio": "EVGENIA K",
+      "tipo": "SAÍDA",
+      "de": "302 - TECON - SEPETIBA TECON S.A.",
+      "para": "-",
+      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 09:30",
+      "imo": "9723162",
+      "navio": "FPMC B NATURE",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 5FB5 - Área de Fundeio B5",
+      "para": "102 - TECAR - CSN MINERAÇÃO S.A.",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 10:30",
+      "imo": "9476288",
+      "navio": "TASSOS N",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 5FB2 - Área de Fundeio B2",
+      "para": "301 - TECON - SEPETIBA TECON S.A.",
+      "agente": "SEASHORE SOLUTIONS COMÉRCIO E SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 11:00",
+      "imo": "9871191",
+      "navio": "ULTRA OCELOT",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
+      "agente": "THP SHIPPING AND LOGISTICS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 13:30",
+      "imo": "9623635",
+      "navio": "CARMEN KNUTSEN",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "agente": "TRIAINA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 14:30",
+      "imo": "9724659",
+      "navio": "MARAN LOYALTY",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 5FE1 - Área de Fundeio E1",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 15:30",
+      "imo": "9945629",
+      "navio": "MOUNT MATTERHORN",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 5FE2 - Área de Fundeio E2",
+      "agente": "WILHELMSEN PORT SERVICES BRASIL LTDA"
     }
   ]
 }
