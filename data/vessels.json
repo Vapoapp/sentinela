@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T08:28:18.506Z",
+  "updatedAt": "2026-12-09T08:29:17.347Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "niteroi": {
       "ok": true,
@@ -172,6 +172,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "09/12/2026 07:00",
+      "imo": "9509516",
+      "navio": "EFFY N",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2N07 - Pátio 8/9",
+      "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "09/12/2026 07:00",
       "imo": "9370070",
       "navio": "SIDDIS SAILOR (REB)",
       "tipo": "SAÍDA",
@@ -181,13 +191,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "09/12/2026 07:00",
-      "imo": "9509516",
-      "navio": "EFFY N",
+      "inicio": "09/12/2026 08:30",
+      "imo": "9715725",
+      "navio": "STARNAV TAURUS",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "2N07 - Pátio 8/9",
-      "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
