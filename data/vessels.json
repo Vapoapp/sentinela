@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T00:52:16.838Z",
+  "updatedAt": "2026-12-09T00:53:15.265Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 74
+      "count": 75
     },
     "niteroi": {
       "ok": true,
@@ -548,6 +548,16 @@
       "de": "2P14 - Terminal Petrobrás (Armazém 14)",
       "para": "Fundeio - 2F06 - LARGO OESTE",
       "agente": "TIDEWATER DO BRASIL S.A."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "08/12/2026 21:55",
+      "imo": "9442067",
+      "navio": "TORDA",
+      "tipo": "MUDANÇA",
+      "de": "2P14 - Terminal Petrobrás (Armazém 14)",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "TIDEWATER NAVEGAÇÃO BRASILEIRA S.A"
     },
     {
       "porto": "Rio de Janeiro",
