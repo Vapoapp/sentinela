@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:39:15.806Z",
+  "updatedAt": "2026-12-10T18:42:02.408Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -14,8 +14,8 @@
       "count": 12
     },
     "angra": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "Timeout"
     }
   },
   "vessels": [
