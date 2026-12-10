@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:00:28.939Z",
+  "updatedAt": "2026-12-10T04:01:16.469Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -312,6 +312,16 @@
     {
       "porto": "Itaguaí",
       "inicio": "10/12/2026 11:00",
+      "imo": "9623635",
+      "navio": "CARMEN KNUTSEN",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "agente": "TRIAINA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 11:00",
       "imo": "9871191",
       "navio": "ULTRA OCELOT",
       "tipo": "ENTRADA",
@@ -338,16 +348,6 @@
       "de": "-",
       "para": "Fundeio - 5FB3 - Área de Fundeio B3",
       "agente": "WILHELMSEN PORT SERVICES BRASIL LTDA"
-    },
-    {
-      "porto": "Itaguaí",
-      "inicio": "10/12/2026 16:30",
-      "imo": "9623635",
-      "navio": "CARMEN KNUTSEN",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
-      "agente": "TRIAINA AGENCIA MARITIMA LTDA"
     }
   ]
 }
