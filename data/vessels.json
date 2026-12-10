@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:01:16.469Z",
+  "updatedAt": "2026-12-10T04:02:16.489Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -281,16 +281,6 @@
     },
     {
       "porto": "Itaguaí",
-      "inicio": "10/12/2026 07:00",
-      "imo": "9980423",
-      "navio": "AIN AL SAROOJ",
-      "tipo": "SAÍDA",
-      "de": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
-      "para": "-",
-      "agente": "THP SHIPPING AND LOGISTICS LTDA"
-    },
-    {
-      "porto": "Itaguaí",
       "inicio": "10/12/2026 08:00",
       "imo": "9852779",
       "navio": "EVGENIA K",
@@ -321,16 +311,6 @@
     },
     {
       "porto": "Itaguaí",
-      "inicio": "10/12/2026 11:00",
-      "imo": "9871191",
-      "navio": "ULTRA OCELOT",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
-      "agente": "THP SHIPPING AND LOGISTICS LTDA"
-    },
-    {
-      "porto": "Itaguaí",
       "inicio": "10/12/2026 14:30",
       "imo": "9724659",
       "navio": "MARAN LOYALTY",
@@ -348,6 +328,26 @@
       "de": "-",
       "para": "Fundeio - 5FB3 - Área de Fundeio B3",
       "agente": "WILHELMSEN PORT SERVICES BRASIL LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 16:30",
+      "imo": "9980423",
+      "navio": "AIN AL SAROOJ",
+      "tipo": "SAÍDA",
+      "de": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
+      "para": "-",
+      "agente": "THP SHIPPING AND LOGISTICS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "10/12/2026 19:00",
+      "imo": "9871191",
+      "navio": "ULTRA OCELOT",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
+      "agente": "THP SHIPPING AND LOGISTICS LTDA"
     }
   ]
 }
