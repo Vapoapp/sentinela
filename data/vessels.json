@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:04:24.732Z",
+  "updatedAt": "2026-12-11T18:05:19.726Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 4
+      "count": 10
     },
     "angra": {
       "ok": true,
@@ -638,6 +638,66 @@
       "de": "302 - TECON - SEPETIBA TECON S.A.",
       "para": "-",
       "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "11/12/2026 20:30",
+      "imo": "9476288",
+      "navio": "TASSOS N",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 5FB2 - Área de Fundeio B2",
+      "para": "301 - TECON - SEPETIBA TECON S.A.",
+      "agente": "SEASHORE SOLUTIONS COMÉRCIO E SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "12/12/2026 07:00",
+      "imo": "9843338",
+      "navio": "YUAN DONG HAI",
+      "tipo": "SAÍDA",
+      "de": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "para": "-",
+      "agente": "TRIAINA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "12/12/2026 10:00",
+      "imo": "9750921",
+      "navio": "BERGE GROSSGLOCKNER",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "12/12/2026 12:30",
+      "imo": "9472684",
+      "navio": "UNION LUCK",
+      "tipo": "SAÍDA",
+      "de": "303 - TECON - SEPETIBA TECON S.A.",
+      "para": "-",
+      "agente": "GEM SHIPPING LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "12/12/2026 15:00",
+      "imo": "1095014",
+      "navio": "GREEN GUANGZHOU",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "303 - TECON - SEPETIBA TECON S.A.",
+      "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "12/12/2026 19:00",
+      "imo": "9534432",
+      "navio": "INDUSTRIAL MOMENTUM",
+      "tipo": "SAÍDA",
+      "de": "301 - TECON - SEPETIBA TECON S.A.",
+      "para": "-",
+      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
     }
   ]
 }
