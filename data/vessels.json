@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T08:14:21.437Z",
+  "updatedAt": "2026-12-12T08:15:23.105Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "niteroi": {
       "ok": true,
@@ -44,6 +44,16 @@
       "inicio": "12/12/2026 02:00",
       "imo": "9678147",
       "navio": "BRAVANTE II",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "-",
+      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "12/12/2026 02:20",
+      "imo": "9271755",
+      "navio": "MARLIN FLAMENGO",
       "tipo": "SAÍDA",
       "de": "Fundeio - 2F06 - LARGO OESTE",
       "para": "-",
