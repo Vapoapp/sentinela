@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T22:59:16.660Z",
+  "updatedAt": "2026-12-12T23:00:31.185Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 45
+      "count": 46
     },
     "niteroi": {
       "ok": true,
@@ -262,22 +262,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "12/12/2026 13:00",
-      "imo": "9439890",
-      "navio": "POSH COURAGE",
-      "tipo": "SAÍDA",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-",
-      "agente": "ISS MARINE SERVICES LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "12/12/2026 13:00",
       "imo": "9578892",
       "navio": "CBO COPACABANA",
       "tipo": "MUDANÇA",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "2P19 - Terminal Petrobrás SC",
       "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "12/12/2026 13:00",
+      "imo": "9439890",
+      "navio": "POSH COURAGE",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-",
+      "agente": "ISS MARINE SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -464,6 +464,16 @@
       "inicio": "13/12/2026 22:00",
       "imo": "9585285",
       "navio": "MSC DIVINA",
+      "tipo": "SAÍDA",
+      "de": "2N04 - Armazém 4 e 5",
+      "para": "-",
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "14/12/2026 20:00",
+      "imo": "9359806",
+      "navio": "MSC SPLENDIDA",
       "tipo": "SAÍDA",
       "de": "2N04 - Armazém 4 e 5",
       "para": "-",
