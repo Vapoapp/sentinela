@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:13:21.256Z",
+  "updatedAt": "2026-12-13T12:14:19.998Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "angra": {
       "ok": true,
@@ -257,6 +257,16 @@
       "tipo": "SAÍDA",
       "de": "302 - TECON - SEPETIBA TECON S.A.",
       "para": "-",
+      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "13/12/2026 15:30",
+      "imo": "9347827",
+      "navio": "INDUSTRIAL DIAMOND",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "302 - TECON - SEPETIBA TECON S.A.",
       "agente": "ALL FLAGS AGENCIAMENTO LTDA"
     },
     {
