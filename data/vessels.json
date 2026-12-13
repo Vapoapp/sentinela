@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T11:29:15.376Z",
+  "updatedAt": "2026-12-13T11:30:25.845Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 14
+      "count": 17
     },
     "niteroi": {
       "ok": true,
@@ -92,12 +92,42 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "13/12/2026 08:00",
+      "imo": "9756951",
+      "navio": "BS UBATUBA",
+      "tipo": "SAÍDA",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-",
+      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "13/12/2026 08:00",
+      "imo": "9668738",
+      "navio": "STARNAV CENTAURUS",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2PAL - Terminal Petrobras AL",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "13/12/2026 08:00",
       "imo": "9530175",
       "navio": "SANTOS SUPPORTER",
       "tipo": "MUDANÇA",
       "de": "2TS1 - Terminal Siderúrgico parte 1",
       "para": "NIT - ATRACADO NITERÓI",
       "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "13/12/2026 08:00",
+      "imo": "9585285",
+      "navio": "MSC DIVINA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2N04 - Armazém 4 e 5",
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
     },
     {
       "porto": "Rio de Janeiro",
