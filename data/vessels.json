@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T22:49:19.748Z",
+  "updatedAt": "2026-12-14T22:50:20.262Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 70
+      "count": 71
     },
     "niteroi": {
       "ok": true,
@@ -592,6 +592,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "15/12/2026 06:00",
+      "imo": "9659531",
+      "navio": "VALARIS DS-8",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F1A - AF Gragoatá",
+      "agente": "SEVEN SEAS SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "15/12/2026 06:00",
       "imo": "9448774",
       "navio": "COSCO MALAYSIA",
       "tipo": "SAÍDA",
@@ -602,12 +612,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "15/12/2026 06:00",
-      "imo": "9659531",
-      "navio": "VALARIS DS-8",
+      "imo": "9766621",
+      "navio": "CBO ALIANÇA",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "Fundeio - 2F1A - AF Gragoatá",
-      "agente": "SEVEN SEAS SERVIÇOS MARÍTIMOS LTDA"
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
     },
     {
       "porto": "Rio de Janeiro",
