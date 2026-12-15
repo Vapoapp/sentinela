@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T08:03:14.785Z",
+  "updatedAt": "2026-12-15T08:04:14.344Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "niteroi": {
       "ok": true,
@@ -61,6 +61,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "15/12/2026 01:30",
+      "imo": "9442067",
+      "navio": "TORDA",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "2P14 - Terminal Petrobrás (Armazém 14)",
+      "agente": "TIDEWATER NAVEGAÇÃO BRASILEIRA S.A"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "15/12/2026 04:00",
       "imo": "9530060",
       "navio": "THOR SUPPLIER",
@@ -102,22 +112,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "15/12/2026 06:00",
-      "imo": "9659531",
-      "navio": "VALARIS DS-8",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F1A - AF Gragoatá",
-      "agente": "SEVEN SEAS SERVIÇOS MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "15/12/2026 06:00",
       "imo": "9448774",
       "navio": "COSCO MALAYSIA",
       "tipo": "SAÍDA",
       "de": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
       "para": "-",
       "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "15/12/2026 06:00",
+      "imo": "9659531",
+      "navio": "VALARIS DS-8",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F1A - AF Gragoatá",
+      "agente": "SEVEN SEAS SERVIÇOS MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
