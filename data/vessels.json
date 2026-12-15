@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T00:29:17.107Z",
+  "updatedAt": "2026-12-15T00:30:26.553Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 77
+      "count": 78
     },
     "niteroi": {
       "ok": true,
@@ -592,22 +592,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "14/12/2026 21:30",
-      "imo": "9339131",
-      "navio": "SKANDI BOTAFOGO",
-      "tipo": "SAÍDA",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "14/12/2026 21:30",
       "imo": "9756951",
       "navio": "BS UBATUBA",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F06 - LARGO OESTE",
       "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "14/12/2026 21:30",
+      "imo": "9339131",
+      "navio": "SKANDI BOTAFOGO",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -631,6 +631,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "15/12/2026 05:00",
+      "imo": "9731406",
+      "navio": "CETUS SPADE",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2N10 - Terminal de Trigo",
+      "agente": "SEASHORE SOLUTIONS COMÉRCIO E SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "15/12/2026 05:30",
       "imo": "9715751",
       "navio": "STARNAV PHOENIX",
@@ -642,22 +652,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "15/12/2026 06:00",
-      "imo": "9659531",
-      "navio": "VALARIS DS-8",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F1A - AF Gragoatá",
-      "agente": "SEVEN SEAS SERVIÇOS MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "15/12/2026 06:00",
       "imo": "9448774",
       "navio": "COSCO MALAYSIA",
       "tipo": "SAÍDA",
       "de": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
       "para": "-",
       "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "15/12/2026 06:00",
+      "imo": "9659531",
+      "navio": "VALARIS DS-8",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F1A - AF Gragoatá",
+      "agente": "SEVEN SEAS SERVIÇOS MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
