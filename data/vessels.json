@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T04:39:14.790Z",
+  "updatedAt": "2026-12-16T04:40:21.566Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 14
+      "count": 16
     },
     "niteroi": {
       "ok": true,
@@ -41,6 +41,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "16/12/2026 03:00",
+      "imo": "9715737",
+      "navio": "STARNAV ANDROMEDA",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "16/12/2026 05:00",
       "imo": "9492127",
       "navio": "SAO SEBASTIAO",
@@ -51,13 +61,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "16/12/2026 06:00",
-      "imo": "9573256",
-      "navio": "BATUÍRA",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "ROCHAMAR AGÊNCIA MARÍTIMA S.A."
+      "inicio": "16/12/2026 05:00",
+      "imo": "9743710",
+      "navio": "HUA YANG LONG",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F01 - Visita",
+      "para": "-",
+      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -72,12 +82,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "16/12/2026 06:00",
-      "imo": "9339131",
-      "navio": "SKANDI BOTAFOGO",
+      "imo": "9573256",
+      "navio": "BATUÍRA",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+      "agente": "ROCHAMAR AGÊNCIA MARÍTIMA S.A."
     },
     {
       "porto": "Rio de Janeiro",
@@ -88,6 +98,16 @@
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO",
       "agente": "INTEREXPRESS SERVIÇOS ADUANEIRO EIRELI"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "16/12/2026 06:00",
+      "imo": "9339131",
+      "navio": "SKANDI BOTAFOGO",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
