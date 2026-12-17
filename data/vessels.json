@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T01:33:16.298Z",
+  "updatedAt": "2026-12-17T01:34:22.045Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 72
+      "count": 74
     },
     "niteroi": {
       "ok": true,
@@ -342,16 +342,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "16/12/2026 13:00",
-      "imo": "9787429",
-      "navio": "OSTREIRO (REB)",
-      "tipo": "MUDANÇA",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "TPBR - BRASCO",
-      "agente": "TIDEWATER DO BRASIL S.A."
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "16/12/2026 13:00",
       "imo": "9710945",
       "navio": "SEACOR NILE (REB)",
       "tipo": "SAÍDA",
@@ -362,8 +352,18 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "16/12/2026 13:00",
-      "imo": "9626443",
-      "navio": "BONGO (REB)",
+      "imo": "9787429",
+      "navio": "OSTREIRO (REB)",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "TPBR - BRASCO",
+      "agente": "TIDEWATER DO BRASIL S.A."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "16/12/2026 13:00",
+      "imo": "9530204",
+      "navio": "SANTOS SOLUTION",
       "tipo": "SAÍDA",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "-",
@@ -372,8 +372,8 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "16/12/2026 13:00",
-      "imo": "9530204",
-      "navio": "SANTOS SOLUTION",
+      "imo": "9626443",
+      "navio": "BONGO (REB)",
       "tipo": "SAÍDA",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "-",
@@ -502,16 +502,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "16/12/2026 19:00",
-      "imo": "9627631",
-      "navio": "CBO IPANEMA",
-      "tipo": "MUDANÇA",
-      "de": "NIT - ATRACADO NITERÓI",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "16/12/2026 19:00",
       "imo": "9627629",
       "navio": "CBO ARPOADOR",
       "tipo": "MUDANÇA",
@@ -522,11 +512,11 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "16/12/2026 19:00",
-      "imo": "9477397",
-      "navio": "CBO CAROLINA",
-      "tipo": "SAÍDA",
-      "de": "DOCKBRASIL - DOCKBRASIL",
-      "para": "-",
+      "imo": "9627631",
+      "navio": "CBO IPANEMA",
+      "tipo": "MUDANÇA",
+      "de": "NIT - ATRACADO NITERÓI",
+      "para": "Fundeio - 2F6A - LARGO",
       "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
     },
     {
@@ -538,6 +528,16 @@
       "de": "ESEN - ESTALEIRO ENAVE / RENAVE",
       "para": "Fundeio - 2F6A - LARGO",
       "agente": "MSC MEDITERRANEAN"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "16/12/2026 19:00",
+      "imo": "9477397",
+      "navio": "CBO CAROLINA",
+      "tipo": "SAÍDA",
+      "de": "DOCKBRASIL - DOCKBRASIL",
+      "para": "-",
+      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -591,6 +591,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "17/12/2026 01:00",
+      "imo": "9752967",
+      "navio": "SEACOR DEMERARA (REB)",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-",
+      "agente": "WILSON SONS SHIPPING SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "17/12/2026 02:00",
       "imo": "9385398",
       "navio": "A.H. CAMOGLI (REB)",
@@ -608,6 +618,16 @@
       "de": "Fundeio - 2F06 - LARGO OESTE",
       "para": "-",
       "agente": "WILSON SONS SHIPPING SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "17/12/2026 02:00",
+      "imo": "9819832",
+      "navio": "PATRIOTIC",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F10 - PREFERENCIAL GNL",
+      "para": "-",
+      "agente": "ISS MARINE SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
