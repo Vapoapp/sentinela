@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T20:53:15.380Z",
+  "updatedAt": "2026-12-17T20:54:39.910Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 76
+      "count": 77
     },
     "niteroi": {
       "ok": true,
@@ -602,6 +602,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "17/12/2026 18:00",
+      "imo": "9418042",
+      "navio": "SKANDI JUPITER",
+      "tipo": "MUDANÇA",
+      "de": "2N05 - Armazém 6",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "17/12/2026 18:00",
       "imo": "9230830",
       "navio": "C-ATLAS (REB)",
       "tipo": "ENTRADA",
@@ -612,12 +622,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "17/12/2026 18:00",
-      "imo": "9418042",
-      "navio": "SKANDI JUPITER",
-      "tipo": "MUDANÇA",
-      "de": "2N05 - Armazém 6",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+      "imo": "9678147",
+      "navio": "BRAVANTE II",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F06 - LARGO OESTE",
+      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
