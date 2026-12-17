@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:27:18.632Z",
+  "updatedAt": "2026-12-17T11:28:23.067Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 7
+      "count": 8
     },
     "angra": {
       "ok": true,
@@ -597,6 +597,16 @@
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 5FB2 - Área de Fundeio B2",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "17/12/2026 12:00",
+      "imo": "9844605",
+      "navio": "AIN GARZIZ",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
       "agente": "L.M.A. SHIPPING  CONSULTING"
     },
     {
