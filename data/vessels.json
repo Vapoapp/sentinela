@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T02:29:31.340Z",
+  "updatedAt": "2026-12-18T02:30:32.240Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 94
+      "count": 95
     },
     "niteroi": {
       "ok": true,
@@ -732,6 +732,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "17/12/2026 21:30",
+      "imo": "9393319",
+      "navio": "MSC RIKKU",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C21 - TECON 3 - MRIO",
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "17/12/2026 21:30",
       "imo": "9347322",
       "navio": "HOS SPRINGFIELD",
       "tipo": "ENTRADA",
@@ -748,16 +758,6 @@
       "de": "Fundeio - 2F6A - LARGO",
       "para": "TPBR - BRASCO",
       "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "17/12/2026 21:30",
-      "imo": "9393319",
-      "navio": "MSC RIKKU",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2C21 - TECON 3 - MRIO",
-      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -822,16 +822,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 06:00",
-      "imo": "9349370",
-      "navio": "NORMAND COMMANDER (REB)",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2TS2 - Terminal Siderúrgico parte 2 a 6",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "18/12/2026 06:00",
       "imo": "3810289680",
       "navio": "BS-8",
       "tipo": "MUDANÇA",
@@ -851,6 +841,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "18/12/2026 06:00",
+      "imo": "9349370",
+      "navio": "NORMAND COMMANDER (REB)",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2TS2 - Terminal Siderúrgico parte 2 a 6",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 07:00",
       "imo": "9471886",
       "navio": "LOG-IN JACARANDA",
@@ -862,8 +862,8 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 07:00",
-      "imo": "2412230048",
-      "navio": "SÃO TOMÉ",
+      "imo": "2412230323",
+      "navio": "SÃO LUIS",
       "tipo": "MUDANÇA",
       "de": "2N16 - Armazém 16",
       "para": "2NTO - Terminal de Óleo",
@@ -872,8 +872,8 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 07:00",
-      "imo": "2412230323",
-      "navio": "SÃO LUIS",
+      "imo": "2412230048",
+      "navio": "SÃO TOMÉ",
       "tipo": "MUDANÇA",
       "de": "2N16 - Armazém 16",
       "para": "2NTO - Terminal de Óleo",
@@ -918,6 +918,16 @@
       "de": "TPS2 - PETROBRAS PS2",
       "para": "-",
       "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "18/12/2026 11:30",
+      "imo": "9437919",
+      "navio": "GRANDE GUINEA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2R12 - TECON 4 - MCAR",
+      "agente": "LACHMANN AGÊNCIA MARÍTIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
