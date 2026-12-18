@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:13:20.732Z",
+  "updatedAt": "2026-12-18T18:14:21.100Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 7
+      "count": 12
     },
     "angra": {
       "ok": true,
@@ -558,6 +558,56 @@
       "de": "-",
       "para": "303 - TECON - SEPETIBA TECON S.A.",
       "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "19/12/2026 00:00",
+      "imo": "9637791",
+      "navio": "GH VISION",
+      "tipo": "SAÍDA",
+      "de": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "para": "-",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "19/12/2026 05:00",
+      "imo": "001E000365",
+      "navio": "KARADENIZ POWERSHIP YURDANUR SULTAN",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 5FA2 - Área de Fundeio A2",
+      "agente": "GAC DO BRASIL LTDA."
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "19/12/2026 16:30",
+      "imo": "9476288",
+      "navio": "TASSOS N",
+      "tipo": "SAÍDA",
+      "de": "301 - TECON - SEPETIBA TECON S.A.",
+      "para": "-",
+      "agente": "SEASHORE SOLUTIONS COMÉRCIO E SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "19/12/2026 17:30",
+      "imo": "9945629",
+      "navio": "MOUNT MATTERHORN",
+      "tipo": "SAÍDA",
+      "de": "102 - TECAR - CSN MINERAÇÃO S.A.",
+      "para": "-",
+      "agente": "WILHELMSEN PORT SERVICES BRASIL LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "19/12/2026 19:00",
+      "imo": "9844605",
+      "navio": "AIN GARZIZ",
+      "tipo": "SAÍDA",
+      "de": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "para": "-",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
     }
   ]
 }
