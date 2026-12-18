@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T20:05:43.198Z",
+  "updatedAt": "2026-12-18T20:06:40.873Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 56
+      "count": 57
     },
     "niteroi": {
       "ok": true,
@@ -521,6 +521,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "18/12/2026 23:00",
+      "imo": "9423190",
+      "navio": "DEBORAH KAY",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "19/12/2026 00:00",
       "imo": "9603233",
       "navio": "AMÉRICO VESPÚCIO",
@@ -686,7 +696,7 @@
       "navio": "CSPC ARIES",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "303 - TECON - SEPETIBA TECON S.A.",
+      "para": "302 - TECON - SEPETIBA TECON S.A.",
       "agente": "ISS MARINE SERVICES LTDA"
     },
     {
