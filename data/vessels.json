@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T14:30:50.903Z",
+  "updatedAt": "2026-12-18T14:31:20.868Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 41
+      "count": 42
     },
     "niteroi": {
       "ok": true,
@@ -152,8 +152,8 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 07:00",
-      "imo": "2412230048",
-      "navio": "SÃO TOMÉ",
+      "imo": "2412230323",
+      "navio": "SÃO LUIS",
       "tipo": "MUDANÇA",
       "de": "2N16 - Armazém 16",
       "para": "2NTO - Terminal de Óleo",
@@ -162,8 +162,8 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 07:00",
-      "imo": "2412230323",
-      "navio": "SÃO LUIS",
+      "imo": "2412230048",
+      "navio": "SÃO TOMÉ",
       "tipo": "MUDANÇA",
       "de": "2N16 - Armazém 16",
       "para": "2NTO - Terminal de Óleo",
@@ -222,22 +222,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 09:00",
-      "imo": "1025124",
-      "navio": "WINDEA CURIE",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "SYNERGY OFFSHORE DO BRASIL LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "18/12/2026 09:00",
       "imo": "9762742",
       "navio": "POSIDONIA LEOPARD (REB)",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F06 - LARGO OESTE",
       "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "18/12/2026 09:00",
+      "imo": "1025124",
+      "navio": "WINDEA CURIE",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "SYNERGY OFFSHORE DO BRASIL LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -428,6 +428,16 @@
       "de": "2C21 - TECON 3 - MRIO",
       "para": "-",
       "agente": "MSC MEDITERRANEAN"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "19/12/2026 20:00",
+      "imo": "9814961",
+      "navio": "SEALOADER 1",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "INTEREXPRESS SERVIÇOS ADUANEIRO EIRELI"
     },
     {
       "porto": "Niterói",
