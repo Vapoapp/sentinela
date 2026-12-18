@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:55:25.916Z",
+  "updatedAt": "2026-12-18T11:56:24.547Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -452,22 +452,22 @@
     {
       "porto": "Itaguaí",
       "inicio": "18/12/2026 14:30",
-      "imo": "1051862",
-      "navio": "CSPC ARIES",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "303 - TECON - SEPETIBA TECON S.A.",
-      "agente": "ISS MARINE SERVICES LTDA"
-    },
-    {
-      "porto": "Itaguaí",
-      "inicio": "18/12/2026 17:30",
       "imo": "9628154",
       "navio": "VALOR",
       "tipo": "SAÍDA",
       "de": "303 - TECON - SEPETIBA TECON S.A.",
       "para": "-",
       "agente": "MSC MEDITERRANEAN SHIPPING DO BRASIL LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "18/12/2026 17:00",
+      "imo": "1051862",
+      "navio": "CSPC ARIES",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "303 - TECON - SEPETIBA TECON S.A.",
+      "agente": "ISS MARINE SERVICES LTDA"
     }
   ]
 }
