@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T00:19:21.762Z",
+  "updatedAt": "2026-12-19T00:20:38.562Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 66
+      "count": 67
     },
     "niteroi": {
       "ok": true,
@@ -272,22 +272,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 11:00",
-      "imo": "9883493",
-      "navio": "SOUTHERN XANTIS",
-      "tipo": "SAÍDA",
-      "de": "TPS2 - PETROBRAS PS2",
-      "para": "-",
-      "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "18/12/2026 11:00",
       "imo": "9690432",
       "navio": "BRAM BUCCANEER",
       "tipo": "MUDANÇA",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "NIT - ATRACADO NITERÓI",
       "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "18/12/2026 11:00",
+      "imo": "9883493",
+      "navio": "SOUTHERN XANTIS",
+      "tipo": "SAÍDA",
+      "de": "TPS2 - PETROBRAS PS2",
+      "para": "-",
+      "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -322,22 +322,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 13:00",
-      "imo": "9530204",
-      "navio": "SANTOS SOLUTION",
-      "tipo": "SAÍDA",
-      "de": "2PAL - Terminal Petrobras AL",
-      "para": "-",
-      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "18/12/2026 13:00",
       "imo": "9630420",
       "navio": "XIAMEN EXPRESS",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "2C22 - TECON 2 - MRIO",
       "agente": "ROCHAMAR AGÊNCIA MARÍTIMA S.A."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "18/12/2026 13:00",
+      "imo": "9530204",
+      "navio": "SANTOS SOLUTION",
+      "tipo": "SAÍDA",
+      "de": "2PAL - Terminal Petrobras AL",
+      "para": "-",
+      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -411,6 +411,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "18/12/2026 16:20",
+      "imo": "9388584",
+      "navio": "MAERSK TOPPER (REB)",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2TS2 - Terminal Siderúrgico parte 2 a 6",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 16:40",
       "imo": "9442055",
       "navio": "TALHA-MAR",
@@ -442,10 +452,10 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 17:00",
-      "imo": "3810289680",
-      "navio": "BS-8",
+      "imo": "2412230048",
+      "navio": "SÃO TOMÉ",
       "tipo": "MUDANÇA",
-      "de": "2P14 - Terminal Petrobrás (Armazém 14)",
+      "de": "2NTO - Terminal de Óleo",
       "para": "2N16 - Armazém 16",
       "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
     },
@@ -462,10 +472,10 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 17:00",
-      "imo": "2412230048",
-      "navio": "SÃO TOMÉ",
+      "imo": "3810289680",
+      "navio": "BS-8",
       "tipo": "MUDANÇA",
-      "de": "2NTO - Terminal de Óleo",
+      "de": "2P14 - Terminal Petrobrás (Armazém 14)",
       "para": "2N16 - Armazém 16",
       "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
     },
@@ -552,26 +562,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "18/12/2026 22:00",
-      "imo": "9351799",
-      "navio": "LOG-IN PANTANAL (REB)",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2C11 - TECON - ICTSI 1",
-      "agente": "MSC MEDITERRANEAN"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "18/12/2026 22:00",
-      "imo": "9530060",
-      "navio": "THOR SUPPLIER",
-      "tipo": "SAÍDA",
-      "de": "2TS1 - Terminal Siderúrgico parte 1",
-      "para": "-",
-      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "18/12/2026 22:00",
       "imo": "9578919",
       "navio": "CBO PACÍFICO",
       "tipo": "MUDANÇA",
@@ -587,6 +577,26 @@
       "tipo": "MUDANÇA",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "2TS1 - Terminal Siderúrgico parte 1",
+      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "18/12/2026 22:00",
+      "imo": "9351799",
+      "navio": "LOG-IN PANTANAL (REB)",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C11 - TECON - ICTSI 1",
+      "agente": "MSC MEDITERRANEAN"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "18/12/2026 22:00",
+      "imo": "9530060",
+      "navio": "THOR SUPPLIER",
+      "tipo": "SAÍDA",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-",
       "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
     },
     {
