@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T17:48:29.290Z",
+  "updatedAt": "2026-12-19T17:49:21.407Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 46
+      "count": 47
     },
     "niteroi": {
       "ok": true,
@@ -382,6 +382,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "19/12/2026 15:00",
+      "imo": "9715751",
+      "navio": "STARNAV PHOENIX",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2TS2 - Terminal Siderúrgico parte 2 a 6",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "19/12/2026 15:00",
       "imo": "9351799",
       "navio": "LOG-IN PANTANAL (REB)",
       "tipo": "SAÍDA",
@@ -392,12 +402,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "19/12/2026 15:00",
-      "imo": "9715751",
-      "navio": "STARNAV PHOENIX",
-      "tipo": "MUDANÇA",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "2TS2 - Terminal Siderúrgico parte 2 a 6",
-      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+      "imo": "9424900",
+      "navio": "ONE MAGNIFICENCE",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C21 - TECON 3 - MRIO",
+      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
