@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:32:22.115Z",
+  "updatedAt": "2026-12-20T11:33:20.218Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -271,23 +271,13 @@
     },
     {
       "porto": "Itaguaí",
-      "inicio": "20/12/2026 12:00",
+      "inicio": "20/12/2026 13:30",
       "imo": "9945629",
       "navio": "MOUNT MATTERHORN",
       "tipo": "SAÍDA",
       "de": "102 - TECAR - CSN MINERAÇÃO S.A.",
       "para": "-",
       "agente": "WILHELMSEN PORT SERVICES BRASIL LTDA"
-    },
-    {
-      "porto": "Itaguaí",
-      "inicio": "20/12/2026 13:30",
-      "imo": "9724659",
-      "navio": "MARAN LOYALTY",
-      "tipo": "MUDANÇA",
-      "de": "Fundeio - F2 - FUNDEIO F2",
-      "para": "102 - TECAR - CSN MINERAÇÃO S.A.",
-      "agente": "L.M.A. SHIPPING  CONSULTING"
     },
     {
       "porto": "Itaguaí",
@@ -298,6 +288,16 @@
       "de": "302 - TECON - SEPETIBA TECON S.A.",
       "para": "-",
       "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "20/12/2026 17:30",
+      "imo": "9724659",
+      "navio": "MARAN LOYALTY",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - F2 - FUNDEIO F2",
+      "para": "102 - TECAR - CSN MINERAÇÃO S.A.",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
     }
   ]
 }
