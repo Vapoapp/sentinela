@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:59:22.313Z",
+  "updatedAt": "2026-12-20T06:00:31.986Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -192,6 +192,16 @@
     {
       "porto": "Itaguaí",
       "inicio": "20/12/2026 10:00",
+      "imo": "9844605",
+      "navio": "AIN GARZIZ",
+      "tipo": "SAÍDA",
+      "de": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "para": "-",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "20/12/2026 10:00",
       "imo": "9945629",
       "navio": "MOUNT MATTERHORN",
       "tipo": "SAÍDA",
@@ -207,16 +217,6 @@
       "tipo": "MUDANÇA",
       "de": "Fundeio - F2 - FUNDEIO F2",
       "para": "102 - TECAR - CSN MINERAÇÃO S.A.",
-      "agente": "L.M.A. SHIPPING  CONSULTING"
-    },
-    {
-      "porto": "Itaguaí",
-      "inicio": "20/12/2026 14:00",
-      "imo": "9844605",
-      "navio": "AIN GARZIZ",
-      "tipo": "SAÍDA",
-      "de": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
-      "para": "-",
       "agente": "L.M.A. SHIPPING  CONSULTING"
     }
   ]
