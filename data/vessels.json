@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T11:29:21.653Z",
+  "updatedAt": "2026-12-21T11:30:32.132Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 16
+      "count": 18
     },
     "niteroi": {
       "ok": true,
@@ -152,6 +152,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "21/12/2026 09:00",
+      "imo": "9573440",
+      "navio": "NORMAND CARIOCA",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-",
+      "agente": "SOLSTAD NAVEGAÇÃO MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "21/12/2026 09:00",
       "imo": "9814961",
       "navio": "SEALOADER 1",
       "tipo": "SAÍDA",
@@ -176,6 +186,16 @@
       "navio": "BOW EXPLORER",
       "tipo": "SAÍDA",
       "de": "TPEX - EXXON SOLUTEC",
+      "para": "-",
+      "agente": "LACHMANN AGÊNCIA MARÍTIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "22/12/2026 10:00",
+      "imo": "9168635",
+      "navio": "BOW FORTUNE",
+      "tipo": "SAÍDA",
+      "de": "2NTO - Terminal de Óleo",
       "para": "-",
       "agente": "LACHMANN AGÊNCIA MARÍTIMA LTDA"
     },
