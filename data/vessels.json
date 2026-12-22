@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T12:34:33.703Z",
+  "updatedAt": "2026-12-22T12:35:38.874Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 39
+      "count": 40
     },
     "niteroi": {
       "ok": true,
@@ -408,6 +408,16 @@
       "de": "2N03 - Terminal de Passageiros 2 - PIER MAUÁ S/A",
       "para": "-",
       "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "23/12/2026 00:01",
+      "imo": "9181467",
+      "navio": "ARTEMIS ANGLER",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2TS1 - Terminal Siderúrgico parte 1",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Niterói",
