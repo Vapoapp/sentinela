@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T14:04:23.266Z",
+  "updatedAt": "2026-12-22T14:05:29.288Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 45
+      "count": 47
     },
     "niteroi": {
       "ok": true,
@@ -362,6 +362,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "22/12/2026 13:00",
+      "imo": "9578672",
+      "navio": "SEA1 GIANT",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "22/12/2026 13:00",
       "imo": "9647631",
       "navio": "HOS CRESTVIEW",
       "tipo": "ENTRADA",
@@ -448,6 +458,16 @@
       "de": "2N03 - Terminal de Passageiros 2 - PIER MAUÁ S/A",
       "para": "-",
       "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "22/12/2026 22:00",
+      "imo": "9442055",
+      "navio": "TALHA-MAR",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F06 - LARGO OESTE",
+      "agente": "TIDEWATER DO BRASIL S.A."
     },
     {
       "porto": "Rio de Janeiro",
