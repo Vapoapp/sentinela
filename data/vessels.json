@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T08:47:22.309Z",
+  "updatedAt": "2026-12-22T08:48:21.182Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 33
+      "count": 34
     },
     "niteroi": {
       "ok": true,
@@ -222,6 +222,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "22/12/2026 08:00",
+      "imo": "9996757",
+      "navio": "CMA CGM OSMIUM",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
+      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "22/12/2026 08:00",
       "imo": "9896270",
       "navio": "BROUWERSGRACHT (BAND. GREYLIST TOKYO MOU)",
       "tipo": "ENTRADA",
@@ -232,12 +242,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "22/12/2026 08:00",
-      "imo": "9996757",
-      "navio": "CMA CGM OSMIUM",
+      "imo": "9896270",
+      "navio": "BROUWERSGRACHT (BAND. GREYLIST TOKYO MOU)",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
-      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+      "para": "Fundeio - WPT 82 - 2F08",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -252,12 +262,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "22/12/2026 08:00",
-      "imo": "9896270",
-      "navio": "BROUWERSGRACHT (BAND. GREYLIST TOKYO MOU)",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - WPT 82 - 2F08",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
+      "imo": "9715737",
+      "navio": "STARNAV ANDROMEDA",
+      "tipo": "SAÍDA",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
