@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T06:31:37.029Z",
+  "updatedAt": "2026-12-23T06:32:34.542Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 21
+      "count": 22
     },
     "niteroi": {
       "ok": true,
@@ -86,6 +86,16 @@
       "navio": "DEBORAH KAY",
       "tipo": "SAÍDA",
       "de": "TPBL - BRICLOG",
+      "para": "-",
+      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "23/12/2026 04:00",
+      "imo": "9530175",
+      "navio": "SANTOS SUPPORTER",
+      "tipo": "SAÍDA",
+      "de": "2PAL - Terminal Petrobras AL",
       "para": "-",
       "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
     },
