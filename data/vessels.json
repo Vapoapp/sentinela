@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T11:47:22.727Z",
+  "updatedAt": "2026-12-23T11:48:21.026Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 35
+      "count": 34
     },
     "niteroi": {
       "ok": true,
@@ -241,16 +241,6 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "23/12/2026 08:30",
-      "imo": "9274317",
-      "navio": "STOLT VIRTUE",
-      "tipo": "MUDANÇA",
-      "de": "TPEX - EXXON SOLUTEC",
-      "para": "Fundeio - WPT 63 - 2F6A",
-      "agente": "TRANSATLANTICA AGENCIAMENTO DE SERVICOS MARITIMOS"
-    },
-    {
-      "porto": "Rio de Janeiro",
       "inicio": "23/12/2026 09:00",
       "imo": "9659579",
       "navio": "BARU MUCURA",
@@ -281,16 +271,6 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "23/12/2026 12:00",
-      "imo": "9628154",
-      "navio": "VALOR",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2C21 - TECON 3 - MRIO",
-      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
       "inicio": "23/12/2026 13:00",
       "imo": "1015375",
       "navio": "SINAR SUMATERA",
@@ -298,6 +278,16 @@
       "de": "-",
       "para": "Fundeio - 2F03 - Feiticeira",
       "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "23/12/2026 13:00",
+      "imo": "9628154",
+      "navio": "VALOR",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C22 - TECON 2 - MRIO",
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
     },
     {
       "porto": "Rio de Janeiro",
