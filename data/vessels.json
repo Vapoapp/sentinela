@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T13:05:26.087Z",
+  "updatedAt": "2026-12-23T13:06:28.457Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 41
+      "count": 42
     },
     "niteroi": {
       "ok": true,
@@ -322,6 +322,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "23/12/2026 13:00",
+      "imo": "9274317",
+      "navio": "STOLT VIRTUE",
+      "tipo": "MUDANÇA",
+      "de": "TPEX - EXXON SOLUTEC",
+      "para": "Fundeio - WPT 63 - 2F6A",
+      "agente": "TRANSATLANTICA AGENCIAMENTO DE SERVICOS MARITIMOS"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "23/12/2026 13:00",
       "imo": "1015375",
       "navio": "SINAR SUMATERA",
       "tipo": "ENTRADA",
@@ -331,13 +341,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "23/12/2026 13:00",
-      "imo": "9274317",
-      "navio": "STOLT VIRTUE",
+      "inicio": "23/12/2026 15:00",
+      "imo": "9382229",
+      "navio": "NORTH OCEAN 102",
       "tipo": "MUDANÇA",
-      "de": "TPEX - EXXON SOLUTEC",
-      "para": "Fundeio - WPT 63 - 2F6A",
-      "agente": "TRANSATLANTICA AGENCIAMENTO DE SERVICOS MARITIMOS"
+      "de": "2N07 - Pátio 8/9",
+      "para": "Fundeio - WPT 61 - 2F6A",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
