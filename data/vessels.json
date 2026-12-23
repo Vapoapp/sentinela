@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:04:22.832Z",
+  "updatedAt": "2026-12-23T19:05:25.031Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -671,16 +671,6 @@
     },
     {
       "porto": "Itaguaí",
-      "inicio": "24/12/2026 10:00",
-      "imo": "9844590",
-      "navio": "AIN ATHUM",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
-      "agente": "ISS MARINE SERVICES LTDA"
-    },
-    {
-      "porto": "Itaguaí",
       "inicio": "24/12/2026 11:00",
       "imo": "8116051",
       "navio": "KPS (KARADENIZ POWERSHIP) ZEYNEP SULTAN",
@@ -688,6 +678,16 @@
       "de": "Fundeio - 5FA2 - Área de Fundeio A2",
       "para": "-",
       "agente": "GAC DO BRASIL LTDA."
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "24/12/2026 14:00",
+      "imo": "9844590",
+      "navio": "AIN ATHUM",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "agente": "ISS MARINE SERVICES LTDA"
     }
   ]
 }
