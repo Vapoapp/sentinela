@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T20:19:39.657Z",
+  "updatedAt": "2026-12-23T20:20:32.680Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 56
+      "count": 57
     },
     "niteroi": {
       "ok": true,
@@ -458,6 +458,16 @@
       "de": "2TS2 - Terminal Siderúrgico parte 2 a 6",
       "para": "2P14 - Terminal Petrobrás (Armazém 14)",
       "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "23/12/2026 19:00",
+      "imo": "9181467",
+      "navio": "ARTEMIS ANGLER",
+      "tipo": "SAÍDA",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
