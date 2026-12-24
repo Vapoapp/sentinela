@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T18:06:38.399Z",
+  "updatedAt": "2026-12-24T18:07:22.081Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 60
+      "count": 62
     },
     "niteroi": {
       "ok": true,
@@ -152,16 +152,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 06:00",
-      "imo": "9788459",
-      "navio": "MR ALDO",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "24/12/2026 06:00",
       "imo": "9400370",
       "navio": "ORIONIS",
       "tipo": "ENTRADA",
@@ -171,13 +161,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "24/12/2026 06:30",
-      "imo": "9521021",
-      "navio": "CBO WAVE (REB)",
+      "inicio": "24/12/2026 06:00",
+      "imo": "9788459",
+      "navio": "MR ALDO",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "ESPR - MacLaren Ilha da Conceição",
-      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -191,13 +181,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "24/12/2026 07:00",
-      "imo": "9799070",
-      "navio": "STARNAV SCORPIUS",
+      "inicio": "24/12/2026 06:30",
+      "imo": "9521021",
+      "navio": "CBO WAVE (REB)",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+      "para": "ESPR - MacLaren Ilha da Conceição",
+      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -241,6 +231,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 07:00",
+      "imo": "9799070",
+      "navio": "STARNAV SCORPIUS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 07:30",
       "imo": "9497127",
       "navio": "CAMPOS CONTENDER",
@@ -258,36 +258,6 @@
       "de": "Fundeio - 2F6A - LARGO",
       "para": "2PAL - Terminal Petrobras AL",
       "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "24/12/2026 08:00",
-      "imo": "9703631",
-      "navio": "BRAM TITAN",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "ESPR - MacLaren Ilha da Conceição",
-      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "24/12/2026 08:00",
-      "imo": "9602875",
-      "navio": "SEBASTIÃO CABOTO",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2C11 - TECON - ICTSI 1",
-      "agente": "LACHMANN AGÊNCIA MARÍTIMA LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "24/12/2026 08:00",
-      "imo": "9756951",
-      "navio": "BS UBATUBA",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F06 - LARGO OESTE",
-      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
     },
     {
       "porto": "Rio de Janeiro",
@@ -312,6 +282,36 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 08:00",
+      "imo": "9602875",
+      "navio": "SEBASTIÃO CABOTO",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C11 - TECON - ICTSI 1",
+      "agente": "LACHMANN AGÊNCIA MARÍTIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 08:00",
+      "imo": "9703631",
+      "navio": "BRAM TITAN",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "ESPR - MacLaren Ilha da Conceição",
+      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 08:00",
+      "imo": "9756951",
+      "navio": "BS UBATUBA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F06 - LARGO OESTE",
+      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 08:00",
       "imo": "9766621",
       "navio": "CBO ALIANÇA",
       "tipo": "MUDANÇA",
@@ -332,12 +332,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 09:00",
-      "imo": "9292773",
-      "navio": "ALESSANDRO VOLTA",
-      "tipo": "MUDANÇA",
-      "de": "TPIC - ILHA COMPRIDA",
-      "para": "Fundeio - WPT 81 - 2F08",
-      "agente": "GAC DO BRASIL LTDA."
+      "imo": "9731406",
+      "navio": "CETUS SPADE",
+      "tipo": "SAÍDA",
+      "de": "2N08 - Pátio 9",
+      "para": "-",
+      "agente": "THP SHIPPING AND LOGISTICS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -352,12 +352,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 09:00",
-      "imo": "9731406",
-      "navio": "CETUS SPADE",
-      "tipo": "SAÍDA",
-      "de": "2N08 - Pátio 9",
-      "para": "-",
-      "agente": "THP SHIPPING AND LOGISTICS LTDA"
+      "imo": "9292773",
+      "navio": "ALESSANDRO VOLTA",
+      "tipo": "MUDANÇA",
+      "de": "TPIC - ILHA COMPRIDA",
+      "para": "Fundeio - WPT 81 - 2F08",
+      "agente": "GAC DO BRASIL LTDA."
     },
     {
       "porto": "Rio de Janeiro",
@@ -412,18 +412,28 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 14:00",
-      "imo": "9762742",
-      "navio": "POSIDONIA LEOPARD (REB)",
+      "imo": "9255098",
+      "navio": "MARLIN YARE (REB)",
       "tipo": "SAÍDA",
-      "de": "2P19 - Terminal Petrobrás SC",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
       "para": "-",
       "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 14:00",
-      "imo": "9648154",
-      "navio": "MAR LIMPO VII",
+      "imo": "9268679",
+      "navio": "FORTE DE SAO MARCOS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPIC - ILHA COMPRIDA",
+      "agente": "GAC DO BRASIL LTDA."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 14:00",
+      "imo": "9273349",
+      "navio": "MARLIN LEBLON",
       "tipo": "SAÍDA",
       "de": "Fundeio - 2F06 - LARGO OESTE",
       "para": "-",
@@ -442,42 +452,32 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 14:00",
+      "imo": "9648154",
+      "navio": "MAR LIMPO VII",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "-",
+      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 14:00",
+      "imo": "9762742",
+      "navio": "POSIDONIA LEOPARD (REB)",
+      "tipo": "SAÍDA",
+      "de": "2P19 - Terminal Petrobrás SC",
+      "para": "-",
+      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 14:00",
       "imo": "9787405",
       "navio": "PARDELA (REB)",
       "tipo": "MUDANÇA",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "2P19 - Terminal Petrobrás SC",
       "agente": "ROCHAMAR AGÊNCIA MARÍTIMA S.A."
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "24/12/2026 14:00",
-      "imo": "9268679",
-      "navio": "FORTE DE SAO MARCOS",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "TPIC - ILHA COMPRIDA",
-      "agente": "GAC DO BRASIL LTDA."
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "24/12/2026 14:00",
-      "imo": "9255098",
-      "navio": "MARLIN YARE (REB)",
-      "tipo": "SAÍDA",
-      "de": "Fundeio - 2F06 - LARGO OESTE",
-      "para": "-",
-      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "24/12/2026 14:00",
-      "imo": "9273349",
-      "navio": "MARLIN LEBLON",
-      "tipo": "SAÍDA",
-      "de": "Fundeio - 2F06 - LARGO OESTE",
-      "para": "-",
-      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -488,6 +488,16 @@
       "de": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
       "para": "-",
       "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 16:00",
+      "imo": "9690432",
+      "navio": "BRAM BUCCANEER",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2P19 - Terminal Petrobrás SC",
+      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -528,6 +538,16 @@
       "de": "-",
       "para": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
       "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 21:00",
+      "imo": "9400370",
+      "navio": "ORIONIS",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F03 - Feiticeira",
+      "para": "-",
+      "agente": "ISS MARINE SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
