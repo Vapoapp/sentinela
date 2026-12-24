@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T01:06:22.746Z",
+  "updatedAt": "2026-12-24T01:07:22.769Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 63
+      "count": 64
     },
     "niteroi": {
       "ok": true,
@@ -442,12 +442,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "23/12/2026 17:00",
-      "imo": "9629017",
-      "navio": "STARLING TIDE (REB)",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "HMS BRASIL AGENCIAMENTOS MARITIMOS LTDA ME"
+      "imo": "9762742",
+      "navio": "POSIDONIA LEOPARD (REB)",
+      "tipo": "MUDANÇA",
+      "de": "2TS2 - Terminal Siderúrgico parte 2 a 6",
+      "para": "2P14 - Terminal Petrobrás (Armazém 14)",
+      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -462,12 +462,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "23/12/2026 17:00",
-      "imo": "9762742",
-      "navio": "POSIDONIA LEOPARD (REB)",
-      "tipo": "MUDANÇA",
-      "de": "2TS2 - Terminal Siderúrgico parte 2 a 6",
-      "para": "2P14 - Terminal Petrobrás (Armazém 14)",
-      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+      "imo": "9629017",
+      "navio": "STARLING TIDE (REB)",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "HMS BRASIL AGENCIAMENTOS MARITIMOS LTDA ME"
     },
     {
       "porto": "Rio de Janeiro",
@@ -542,6 +542,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 06:00",
+      "imo": "9400370",
+      "navio": "ORIONIS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F03 - Feiticeira",
+      "agente": "ISS MARINE SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 06:00",
       "imo": "9628154",
       "navio": "VALOR",
       "tipo": "SAÍDA",
@@ -561,13 +571,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "24/12/2026 06:00",
-      "imo": "9400370",
-      "navio": "ORIONIS",
+      "inicio": "24/12/2026 06:30",
+      "imo": "9521021",
+      "navio": "CBO WAVE (REB)",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "Fundeio - 2F03 - Feiticeira",
-      "agente": "ISS MARINE SERVICES LTDA"
+      "para": "ESPR - MacLaren Ilha da Conceição",
+      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
