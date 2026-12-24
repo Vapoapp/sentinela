@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T01:10:27.853Z",
+  "updatedAt": "2026-12-24T01:11:19.710Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 68
+      "count": 69
     },
     "niteroi": {
       "ok": true,
@@ -342,22 +342,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "23/12/2026 13:00",
-      "imo": "1015375",
-      "navio": "SINAR SUMATERA",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F03 - Feiticeira",
-      "agente": "ISS MARINE SERVICES LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "23/12/2026 13:00",
       "imo": "9274317",
       "navio": "STOLT VIRTUE",
       "tipo": "MUDANÇA",
       "de": "TPEX - EXXON SOLUTEC",
       "para": "Fundeio - WPT 63 - 2F6A",
       "agente": "TRANSATLANTICA AGENCIAMENTO DE SERVICOS MARITIMOS"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "23/12/2026 13:00",
+      "imo": "1015375",
+      "navio": "SINAR SUMATERA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F03 - Feiticeira",
+      "agente": "ISS MARINE SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -592,12 +592,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 07:00",
-      "imo": "9403786",
-      "navio": "COSTA DO FUTURO (REB)",
-      "tipo": "MUDANÇA",
-      "de": "TPBK - BRASKEM",
-      "para": "Fundeio - WPT 92 - AF Preferencial Gusa",
-      "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
+      "imo": "9731406",
+      "navio": "CETUS SPADE",
+      "tipo": "SAÍDA",
+      "de": "2N08 - Pátio 9",
+      "para": "-",
+      "agente": "THP SHIPPING AND LOGISTICS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -612,12 +612,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "24/12/2026 07:00",
-      "imo": "9731406",
-      "navio": "CETUS SPADE",
-      "tipo": "SAÍDA",
-      "de": "2N08 - Pátio 9",
-      "para": "-",
-      "agente": "THP SHIPPING AND LOGISTICS LTDA"
+      "imo": "9403786",
+      "navio": "COSTA DO FUTURO (REB)",
+      "tipo": "MUDANÇA",
+      "de": "TPBK - BRASKEM",
+      "para": "Fundeio - WPT 92 - AF Preferencial Gusa",
+      "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -677,6 +677,16 @@
       "tipo": "ENTRADA",
       "de": "-",
       "para": "TPP1 - PETROBRAS PP1",
+      "agente": "GAC DO BRASIL LTDA."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "24/12/2026 14:00",
+      "imo": "9268679",
+      "navio": "FORTE DE SAO MARCOS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPIC - ILHA COMPRIDA",
       "agente": "GAC DO BRASIL LTDA."
     },
     {
