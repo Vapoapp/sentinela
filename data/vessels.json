@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:23:23.725Z",
+  "updatedAt": "2026-12-24T17:24:21.825Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "niteroi": {
       "ok": true,
-      "count": 5
+      "count": 7
     },
     "itaguai": {
       "ok": true,
@@ -632,6 +632,16 @@
     {
       "porto": "Niterói",
       "inicio": "24/12/2026 13:00",
+      "imo": "9418705",
+      "navio": "OCEANICASUB IX (REB)",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
+      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
+    },
+    {
+      "porto": "Niterói",
+      "inicio": "24/12/2026 13:00",
       "imo": "9763772",
       "navio": "STIM STAR BRASIL",
       "tipo": "MUDANÇA",
@@ -648,6 +658,16 @@
       "de": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
       "para": "-",
       "agente": "HMS BRASIL AGENCIAMENTOS MARITIMOS LTDA ME"
+    },
+    {
+      "porto": "Niterói",
+      "inicio": "24/12/2026 20:00",
+      "imo": "9644134",
+      "navio": "PRION",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
+      "agente": "TIDEWATER DO BRASIL S.A."
     },
     {
       "porto": "Itaguaí",
