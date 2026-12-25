@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T15:09:27.807Z",
+  "updatedAt": "2026-12-25T15:10:27.225Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 30
+      "count": 31
     },
     "niteroi": {
       "ok": true,
@@ -252,6 +252,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "25/12/2026 13:00",
+      "imo": "9690432",
+      "navio": "BRAM BUCCANEER",
+      "tipo": "SAÍDA",
+      "de": "2P19 - Terminal Petrobrás SC",
+      "para": "-",
+      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "25/12/2026 13:00",
       "imo": "1015375",
       "navio": "SINAR SUMATERA",
       "tipo": "MUDANÇA",
@@ -271,13 +281,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "25/12/2026 13:00",
-      "imo": "9690432",
-      "navio": "BRAM BUCCANEER",
-      "tipo": "SAÍDA",
-      "de": "2P19 - Terminal Petrobrás SC",
-      "para": "-",
-      "agente": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA"
+      "inicio": "25/12/2026 14:00",
+      "imo": "9424986",
+      "navio": "SAVEIROS ATOBÁ",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "2P19 - Terminal Petrobrás SC",
+      "agente": "TIDEWATER DO BRASIL S.A."
     },
     {
       "porto": "Rio de Janeiro",
