@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T12:51:18.914Z",
+  "updatedAt": "2026-12-26T12:52:37.687Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 27
+      "count": 28
     },
     "niteroi": {
       "ok": true,
@@ -71,6 +71,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "26/12/2026 04:00",
+      "imo": "9943085",
+      "navio": "MAERSK REDWOOD",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C11 - TECON - ICTSI 1",
+      "agente": "LACHMANN AGÊNCIA MARÍTIMA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "26/12/2026 04:30",
       "imo": "9649029",
       "navio": "SEVEN WAVES",
@@ -132,16 +142,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "26/12/2026 08:00",
-      "imo": "1015375",
-      "navio": "SINAR SUMATERA",
-      "tipo": "SAÍDA",
-      "de": "2C21 - TECON 3 - MRIO",
-      "para": "-",
-      "agente": "ISS MARINE SERVICES LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "26/12/2026 08:00",
       "imo": "9476915",
       "navio": "BUSHBUCK (REB)",
       "tipo": "ENTRADA",
@@ -158,6 +158,16 @@
       "de": "2TS1 - Terminal Siderúrgico parte 1",
       "para": "-",
       "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "26/12/2026 08:00",
+      "imo": "1015375",
+      "navio": "SINAR SUMATERA",
+      "tipo": "SAÍDA",
+      "de": "2C21 - TECON 3 - MRIO",
+      "para": "-",
+      "agente": "ISS MARINE SERVICES LTDA"
     },
     {
       "porto": "Rio de Janeiro",
