@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T04:19:23.933Z",
+  "updatedAt": "2026-12-27T04:20:32.404Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "niteroi": {
       "ok": true,
@@ -122,22 +122,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "27/12/2026 06:00",
-      "imo": "9767821",
-      "navio": "CBO BOSSA NOVA",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "27/12/2026 06:00",
       "imo": "9641259",
       "navio": "MAR LIMPO IV",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "TPBR - BRASCO",
       "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "27/12/2026 06:00",
+      "imo": "9767821",
+      "navio": "CBO BOSSA NOVA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
     },
     {
       "porto": "Rio de Janeiro",
@@ -148,6 +148,16 @@
       "de": "Fundeio - 2F1A - AF Gragoatá",
       "para": "-",
       "agente": "OCEAN MARINE AGENCIAMENTO E SERVIÇOS MARITIMOS EIRELI"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "27/12/2026 08:00",
+      "imo": "9578919",
+      "navio": "CBO PACÍFICO",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2PAL - Terminal Petrobras AL",
+      "agente": "CBO SERVIÇOS MARÍTIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
