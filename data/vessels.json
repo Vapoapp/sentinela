@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T15:53:23.460Z",
+  "updatedAt": "2026-12-27T15:54:22.545Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 33
+      "count": 35
     },
     "niteroi": {
       "ok": true,
@@ -222,6 +222,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "27/12/2026 10:00",
+      "imo": "9659634",
+      "navio": "BARU TESORO",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "2TS1 - Terminal Siderúrgico parte 1",
+      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "27/12/2026 10:00",
       "imo": "9926245",
       "navio": "GREENHOUSE",
       "tipo": "ENTRADA",
@@ -252,12 +262,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "27/12/2026 12:00",
-      "imo": "9268679",
-      "navio": "FORTE DE SAO MARCOS",
+      "imo": "9659634",
+      "navio": "BARU TESORO",
       "tipo": "SAÍDA",
-      "de": "Fundeio - WPT 61 - 2F6A",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
       "para": "-",
-      "agente": "GAC DO BRASIL LTDA."
+      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
     },
     {
       "porto": "Rio de Janeiro",
@@ -268,6 +278,16 @@
       "de": "Fundeio - 2F6A - LARGO",
       "para": "-",
       "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "27/12/2026 12:00",
+      "imo": "9268679",
+      "navio": "FORTE DE SAO MARCOS",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - WPT 61 - 2F6A",
+      "para": "-",
+      "agente": "GAC DO BRASIL LTDA."
     },
     {
       "porto": "Rio de Janeiro",
