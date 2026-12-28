@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T05:32:22.514Z",
+  "updatedAt": "2026-12-28T05:33:18.490Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "niteroi": {
       "ok": true,
@@ -19,6 +19,16 @@
     }
   },
   "vessels": [
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "28/12/2026 01:00",
+      "imo": "9715725",
+      "navio": "STARNAV TAURUS",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2TS1 - Terminal Siderúrgico parte 1",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
     {
       "porto": "Rio de Janeiro",
       "inicio": "28/12/2026 05:30",
