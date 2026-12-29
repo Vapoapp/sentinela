@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T11:11:22.889Z",
+  "updatedAt": "2026-12-29T11:12:26.048Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 39
+      "count": 40
     },
     "niteroi": {
       "ok": true,
@@ -382,6 +382,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "29/12/2026 23:00",
+      "imo": "9448308",
+      "navio": "PAUWGRACHT",
+      "tipo": "SAÍDA",
+      "de": "2N07 - Pátio 8/9",
+      "para": "-",
+      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "29/12/2026 23:00",
       "imo": "9514092",
       "navio": "BJ BLUE MARLIN",
       "tipo": "MUDANÇA",
@@ -391,13 +401,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "29/12/2026 23:00",
-      "imo": "9448308",
-      "navio": "PAUWGRACHT",
-      "tipo": "SAÍDA",
-      "de": "2N07 - Pátio 8/9",
-      "para": "-",
-      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
+      "inicio": "30/12/2026 05:00",
+      "imo": "9937983",
+      "navio": "CHEM ORCHARD",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPEX - EXXON SOLUTEC",
+      "agente": "NORTH STAR SUDESTE SERVICOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
