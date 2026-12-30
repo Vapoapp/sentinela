@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:59:22.551Z",
+  "updatedAt": "2026-12-30T18:00:58.508Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 6
+      "count": 14
     },
     "angra": {
       "ok": true,
@@ -748,6 +748,86 @@
       "de": "-",
       "para": "Fundeio - 5FB3 - Área de Fundeio B3",
       "agente": "WILHELMSEN PORT SERVICES BRASIL LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "30/12/2026 22:00",
+      "imo": "9596650",
+      "navio": "W-PACIFIC",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "101 - TECAR - CSN MINERAÇÃO S.A.",
+      "agente": "WILHELMSEN PORT SERVICES BRASIL LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "31/12/2026 06:00",
+      "imo": "9865893",
+      "navio": "WESTERN EGDA",
+      "tipo": "SAÍDA",
+      "de": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
+      "para": "-",
+      "agente": "GEM SHIPPING LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "31/12/2026 08:30",
+      "imo": "9927287",
+      "navio": "MSC DARIA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "303 - TECON - SEPETIBA TECON S.A.",
+      "agente": "MSC MEDITERRANEAN SHIPPING DO BRASIL LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "31/12/2026 09:30",
+      "imo": "9360207",
+      "navio": "INDUSTRIAL DART",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "302 - TECON - SEPETIBA TECON S.A.",
+      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "31/12/2026 15:00",
+      "imo": "9910753",
+      "navio": "SHANDONG NEW ERA",
+      "tipo": "SAÍDA",
+      "de": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "para": "-",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "31/12/2026 16:00",
+      "imo": "9597185",
+      "navio": "EDWARD N",
+      "tipo": "SAÍDA",
+      "de": "102 - TECAR - CSN MINERAÇÃO S.A.",
+      "para": "-",
+      "agente": "THP SHIPPING AND LOGISTICS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "31/12/2026 17:30",
+      "imo": "9476630",
+      "navio": "JIUHUA BRUSSEL",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 5FB1 - Área de Fundeio B1",
+      "para": "102 - TECAR - CSN MINERAÇÃO S.A.",
+      "agente": "THP SHIPPING AND LOGISTICS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "31/12/2026 19:30",
+      "imo": "1024027",
+      "navio": "APOLLONIS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
     }
   ]
 }
