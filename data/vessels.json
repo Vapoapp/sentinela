@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T00:15:27.453Z",
+  "updatedAt": "2026-12-31T00:16:20.834Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 77
+      "count": 78
     },
     "niteroi": {
       "ok": true,
@@ -392,16 +392,6 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "30/12/2026 12:00",
-      "imo": "9827281",
-      "navio": "CBO TERRA BRASILIS",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "30/12/2026 12:00",
       "imo": "9440679",
       "navio": "PETREL",
       "tipo": "MUDANÇA",
@@ -412,12 +402,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "30/12/2026 12:00",
-      "imo": "9356701",
-      "navio": "ONE THESEUS",
+      "imo": "9827281",
+      "navio": "CBO TERRA BRASILIS",
       "tipo": "ENTRADA",
       "de": "-",
-      "para": "2C21 - TECON 3 - MRIO",
-      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
     },
     {
       "porto": "Rio de Janeiro",
@@ -428,6 +418,16 @@
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO",
       "agente": "COASTAL OFFSHORE LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "30/12/2026 12:00",
+      "imo": "9356701",
+      "navio": "ONE THESEUS",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2C21 - TECON 3 - MRIO",
+      "agente": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -502,12 +502,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "30/12/2026 15:00",
-      "imo": "9494618",
-      "navio": "A.H. VALLETTA (REB)",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO",
-      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
+      "imo": "9762742",
+      "navio": "POSIDONIA LEOPARD (REB)",
+      "tipo": "MUDANÇA",
+      "de": "2PAL - Terminal Petrobras AL",
+      "para": "Fundeio - 2F06 - LARGO OESTE",
+      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -522,12 +522,12 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "30/12/2026 15:00",
-      "imo": "9762742",
-      "navio": "POSIDONIA LEOPARD (REB)",
-      "tipo": "MUDANÇA",
-      "de": "2PAL - Terminal Petrobras AL",
-      "para": "Fundeio - 2F06 - LARGO OESTE",
-      "agente": "HOSKEN SERVICOS MARITIMOS LTDA"
+      "imo": "9494618",
+      "navio": "A.H. VALLETTA (REB)",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO",
+      "agente": "COMPANHIA BRASILEIRA DE OFFSHORE - CBO"
     },
     {
       "porto": "Rio de Janeiro",
@@ -602,22 +602,22 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "30/12/2026 17:30",
-      "imo": "9334179",
-      "navio": "CAPTAIN NICHOLAS Z (REB)",
-      "tipo": "SAÍDA",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-",
-      "agente": "COASTAL OFFSHORE LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "30/12/2026 17:30",
       "imo": "9482330",
       "navio": "MULTIPLICITY (REB)",
       "tipo": "MUDANÇA",
       "de": "Fundeio - 2F06 - LARGO OESTE",
       "para": "2P19 - Terminal Petrobrás SC",
       "agente": "WILSON SONS SHIPPING SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "30/12/2026 17:30",
+      "imo": "9334179",
+      "navio": "CAPTAIN NICHOLAS Z (REB)",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-",
+      "agente": "COASTAL OFFSHORE LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -728,6 +728,16 @@
       "de": "Fundeio - 2F01 - Visita",
       "para": "-",
       "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "31/12/2026 08:00",
+      "imo": "9782508",
+      "navio": "KIRISHIMA",
+      "tipo": "SAÍDA",
+      "de": "Fundeio - 2F01S - Visita Sul",
+      "para": "-",
+      "agente": "GAC DO BRASIL LTDA."
     },
     {
       "porto": "Rio de Janeiro",
