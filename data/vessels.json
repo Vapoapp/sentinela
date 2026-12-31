@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:54:22.990Z",
+  "updatedAt": "2026-12-31T03:55:27.345Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -271,16 +271,6 @@
     },
     {
       "porto": "Itaguaí",
-      "inicio": "31/12/2026 15:00",
-      "imo": "9910753",
-      "navio": "SHANDONG NEW ERA",
-      "tipo": "SAÍDA",
-      "de": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
-      "para": "-",
-      "agente": "L.M.A. SHIPPING  CONSULTING"
-    },
-    {
-      "porto": "Itaguaí",
       "inicio": "31/12/2026 16:30",
       "imo": "9476630",
       "navio": "JIUHUA BRUSSEL",
@@ -288,6 +278,16 @@
       "de": "Fundeio - 5FB1 - Área de Fundeio B1",
       "para": "102 - TECAR - CSN MINERAÇÃO S.A.",
       "agente": "THP SHIPPING AND LOGISTICS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "31/12/2026 16:30",
+      "imo": "9910753",
+      "navio": "SHANDONG NEW ERA",
+      "tipo": "SAÍDA",
+      "de": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+      "para": "-",
+      "agente": "L.M.A. SHIPPING  CONSULTING"
     }
   ]
 }
