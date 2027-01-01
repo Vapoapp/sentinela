@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T01:52:16.908Z",
+  "updatedAt": "2027-01-01T01:53:14.153Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 83
+      "count": 84
     },
     "niteroi": {
       "ok": true,
@@ -711,23 +711,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "01/01/2027 06:00",
-      "imo": "9353204",
-      "navio": "SKANDI RIO",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2N05 - Armazém 6",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "01/01/2027 06:00",
-      "imo": "9467548",
-      "navio": "REVENGER",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2N10 - Terminal de Trigo",
-      "agente": "SEASHORE SOLUTIONS COMÉRCIO E SERVIÇOS MARÍTIMOS LTDA"
+      "inicio": "31/12/2026 23:30",
+      "imo": "9756951",
+      "navio": "BS UBATUBA",
+      "tipo": "SAÍDA",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-",
+      "agente": "SABAHMAR SERVIÇOS MARÍTIMOS LTDA - ME"
     },
     {
       "porto": "Rio de Janeiro",
@@ -742,12 +732,32 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "01/01/2027 06:00",
+      "imo": "9467548",
+      "navio": "REVENGER",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2N10 - Terminal de Trigo",
+      "agente": "SEASHORE SOLUTIONS COMÉRCIO E SERVIÇOS MARÍTIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/01/2027 06:00",
       "imo": "8807636",
       "navio": "ALKHALIL",
       "tipo": "ENTRADA",
       "de": "-",
       "para": "Fundeio - 2F03 - Feiticeira",
       "agente": "ROCHAMAR AGÊNCIA MARÍTIMA S.A."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/01/2027 06:00",
+      "imo": "9353204",
+      "navio": "SKANDI RIO",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2N05 - Armazém 6",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
