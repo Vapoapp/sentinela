@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T06:29:18.690Z",
+  "updatedAt": "2027-01-01T06:30:46.187Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 17
+      "count": 18
     },
     "niteroi": {
       "ok": true,
@@ -31,6 +31,16 @@
     },
     {
       "porto": "Rio de Janeiro",
+      "inicio": "01/01/2027 03:30",
+      "imo": "9715737",
+      "navio": "STARNAV ANDROMEDA",
+      "tipo": "MUDANÇA",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "2PAL - Terminal Petrobras AL",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
       "inicio": "01/01/2027 04:30",
       "imo": "9696802",
       "navio": "STARNAV AQUARIUS (REB)",
@@ -38,36 +48,6 @@
       "de": "2TS1 - Terminal Siderúrgico parte 1",
       "para": "Fundeio - 2F6A - LARGO",
       "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "01/01/2027 06:00",
-      "imo": "8807636",
-      "navio": "ALKHALIL",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "Fundeio - 2F03 - Feiticeira",
-      "agente": "ROCHAMAR AGÊNCIA MARÍTIMA S.A."
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "01/01/2027 06:00",
-      "imo": "9343132",
-      "navio": "Costa Serena",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2N02 - TERMINAL DE PASSAGEIROS 1",
-      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
-    },
-    {
-      "porto": "Rio de Janeiro",
-      "inicio": "01/01/2027 06:00",
-      "imo": "9353204",
-      "navio": "SKANDI RIO",
-      "tipo": "ENTRADA",
-      "de": "-",
-      "para": "2N05 - Armazém 6",
-      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
@@ -88,6 +68,36 @@
       "de": "Fundeio - 2F06 - LARGO OESTE",
       "para": "-",
       "agente": "WILSON SONS SHIPPING SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/01/2027 06:00",
+      "imo": "9343132",
+      "navio": "Costa Serena",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2N02 - TERMINAL DE PASSAGEIROS 1",
+      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/01/2027 06:00",
+      "imo": "8807636",
+      "navio": "ALKHALIL",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 2F03 - Feiticeira",
+      "agente": "ROCHAMAR AGÊNCIA MARÍTIMA S.A."
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/01/2027 06:00",
+      "imo": "9353204",
+      "navio": "SKANDI RIO",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "2N05 - Armazém 6",
+      "agente": "SOLANA AGENCIA MARITIMA LTDA"
     },
     {
       "porto": "Rio de Janeiro",
