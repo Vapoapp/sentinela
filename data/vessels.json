@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T00:51:15.067Z",
+  "updatedAt": "2027-01-01T00:52:33.967Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 81
+      "count": 82
     },
     "niteroi": {
       "ok": true,
@@ -797,6 +797,16 @@
       "tipo": "ENTRADA",
       "de": "-",
       "para": "2C11 - TECON - ICTSI 1",
+      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "01/01/2027 17:30",
+      "imo": "9343132",
+      "navio": "Costa Serena",
+      "tipo": "SAÍDA",
+      "de": "2N02 - TERMINAL DE PASSAGEIROS 1",
+      "para": "-",
       "agente": "ALL FLAGS AGENCIAMENTO LTDA"
     },
     {
