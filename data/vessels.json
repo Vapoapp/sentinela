@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-02T08:10:38.053Z",
+  "updatedAt": "2027-01-02T08:11:16.752Z",
   "portos": {
     "rio": {
       "ok": true,
-      "count": 14
+      "count": 17
     },
     "niteroi": {
       "ok": true,
@@ -102,6 +102,16 @@
     {
       "porto": "Rio de Janeiro",
       "inicio": "02/01/2027 06:00",
+      "imo": "9799082",
+      "navio": "STARNAV HYDRA",
+      "tipo": "MUDANÇA",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2TS1 - Terminal Siderúrgico parte 1",
+      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "02/01/2027 06:00",
       "imo": "9642590",
       "navio": "PINGUIM",
       "tipo": "ENTRADA",
@@ -111,13 +121,13 @@
     },
     {
       "porto": "Rio de Janeiro",
-      "inicio": "02/01/2027 06:00",
-      "imo": "9799082",
-      "navio": "STARNAV HYDRA",
-      "tipo": "MUDANÇA",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "2TS1 - Terminal Siderúrgico parte 1",
-      "agente": "STARNAV SERVIÇOS MARITIMOS LTDA"
+      "inicio": "02/01/2027 06:30",
+      "imo": "9723253",
+      "navio": "BREMERHAVEN EXPRESS",
+      "tipo": "SAÍDA",
+      "de": "2C22 - TECON 2 - MRIO",
+      "para": "-",
+      "agente": "ROCHAMAR AGÊNCIA MARÍTIMA S.A."
     },
     {
       "porto": "Rio de Janeiro",
@@ -148,6 +158,26 @@
       "de": "-",
       "para": "TPGE - WELLSTREAM BHGE BARDELA CAXIMBAU",
       "agente": "WILSON SONS SHIPPING SERVICES LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "02/01/2027 10:00",
+      "imo": "9594303",
+      "navio": "UAL HARRIER",
+      "tipo": "SAÍDA",
+      "de": "2C11 - TECON - ICTSI 1",
+      "para": "-",
+      "agente": "ALL FLAGS AGENCIAMENTO LTDA"
+    },
+    {
+      "porto": "Rio de Janeiro",
+      "inicio": "02/01/2027 15:00",
+      "imo": "9785457",
+      "navio": "MSC RAYSHMI",
+      "tipo": "SAÍDA",
+      "de": "2C21 - TECON 3 - MRIO",
+      "para": "-",
+      "agente": "MSC MEDITERRANEAN SHIPPING BRASIL LTDA"
     },
     {
       "porto": "Rio de Janeiro",
