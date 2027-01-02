@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:35:23.521Z",
+  "updatedAt": "2027-01-02T06:36:18.437Z",
   "portos": {
     "rio": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "itaguai": {
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "angra": {
       "ok": true,
@@ -81,16 +81,6 @@
     },
     {
       "porto": "Itaguaí",
-      "inicio": "02/01/2027 07:30",
-      "imo": "9976056",
-      "navio": "GREEN KOTKA",
-      "tipo": "SAÍDA",
-      "de": "303 - TECON - SEPETIBA TECON S.A.",
-      "para": "-",
-      "agente": "ISS MARINE SERVICES LTDA"
-    },
-    {
-      "porto": "Itaguaí",
       "inicio": "02/01/2027 09:00",
       "imo": "9476630",
       "navio": "JIUHUA BRUSSEL",
@@ -128,6 +118,26 @@
       "de": "-",
       "para": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
       "agente": "ORION RODOS MARITIMA E PORTUARIA LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "02/01/2027 15:00",
+      "imo": "9871787",
+      "navio": "EMPRESS ZONDA",
+      "tipo": "ENTRADA",
+      "de": "-",
+      "para": "Fundeio - 5FB1 - Área de Fundeio B1",
+      "agente": "THP SHIPPING AND LOGISTICS LTDA"
+    },
+    {
+      "porto": "Itaguaí",
+      "inicio": "02/01/2027 16:30",
+      "imo": "9976056",
+      "navio": "GREEN KOTKA",
+      "tipo": "SAÍDA",
+      "de": "303 - TECON - SEPETIBA TECON S.A.",
+      "para": "-",
+      "agente": "ISS MARINE SERVICES LTDA"
     },
     {
       "porto": "Itaguaí",
